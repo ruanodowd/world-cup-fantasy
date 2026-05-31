@@ -1,0 +1,8 @@
+*.pyc
+.DS_Store
+dataset/raw_data/*.csv
+dataset/raw_data/tournament_format/*.csv
+*.tsv
+*.db
+*.json
+dataset/raw_data/wikipedia_entry.md

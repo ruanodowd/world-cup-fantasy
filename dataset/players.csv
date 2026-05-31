@@ -1,0 +1,1248 @@
+group,team,coach,position,player_name,sort_name,caps,goals,club,club_nationality,captain
+Group A,Czech Republic,Miroslav Koubek,GK,Matěj Kovář,"Kovar, Matej",19,0,PSV Eindhoven,NED,False
+Group A,Czech Republic,Miroslav Koubek,GK,Jindřich Staněk,"Stanek, Jindrich",14,0,Slavia Prague,CZE,False
+Group A,Czech Republic,Miroslav Koubek,GK,Lukáš Horníček,"Hornicek, Lukas",0,0,Braga,POR,False
+Group A,Czech Republic,Miroslav Koubek,DF,Vladimír Coufal,"Coufal, Vladimir",61,2,TSG Hoffenheim,GER,False
+Group A,Czech Republic,Miroslav Koubek,DF,Tomáš Holeš,"Holes, Tomas",39,2,Slavia Prague,CZE,False
+Group A,Czech Republic,Miroslav Koubek,DF,Ladislav Krejčí,"Krejci, Ladislav",25,5,Wolverhampton Wanderers,ENG,True
+Group A,Czech Republic,Miroslav Koubek,DF,David Zima,"Zima, David",24,1,Slavia Prague,CZE,False
+Group A,Czech Republic,Miroslav Koubek,DF,Jaroslav Zelený,"Zeleny, Jaroslav",21,0,Sparta Prague,CZE,False
+Group A,Czech Republic,Miroslav Koubek,DF,David Jurásek,"Jurasek, David",16,1,Slavia Prague,CZE,False
+Group A,Czech Republic,Miroslav Koubek,DF,David Douděra,"Doudera, David",15,2,Slavia Prague,CZE,False
+Group A,Czech Republic,Miroslav Koubek,DF,Robin Hranáč,"Hranac, Robin",12,1,TSG Hoffenheim,GER,False
+Group A,Czech Republic,Miroslav Koubek,DF,Štěpán Chaloupek,"Chaloupek, Stepan",3,0,Slavia Prague,CZE,False
+Group A,Czech Republic,Miroslav Koubek,MF,Tomáš Souček,"Soucek, Tomas",89,17,West Ham United,ENG,False
+Group A,Czech Republic,Miroslav Koubek,MF,Vladimír Darida,"Darida, Vladimir",78,8,Hradec Králové,CZE,False
+Group A,Czech Republic,Miroslav Koubek,MF,Lukáš Provod,"Provod, Lukas",37,3,Slavia Prague,CZE,False
+Group A,Czech Republic,Miroslav Koubek,MF,Michal Sadílek,"Sadilek, Michal",33,1,Slavia Prague,CZE,False
+Group A,Czech Republic,Miroslav Koubek,MF,Pavel Šulc,"Sulc, Pavel",20,5,Lyon,FRA,False
+Group A,Czech Republic,Miroslav Koubek,MF,Lukáš Červ,"Cerv, Lukas",15,2,Viktoria Plzeň,CZE,False
+Group A,Czech Republic,Miroslav Koubek,MF,Tomáš Ladra,"Ladra, Tomas",1,0,Viktoria Plzeň,CZE,False
+Group A,Czech Republic,Miroslav Koubek,MF,Pavel Bucha,"Bucha, Pavel",0,0,FC Cincinnati,USA,False
+Group A,Czech Republic,Miroslav Koubek,MF,Hugo Sochůrek,"Sochurek, Hugo",0,0,Sparta Prague,CZE,False
+Group A,Czech Republic,Miroslav Koubek,MF,Alexandr Sojka,"Sojka, Alexandr",0,0,Viktoria Plzeň,CZE,False
+Group A,Czech Republic,Miroslav Koubek,MF,Denis Višinský,"Visinsky, Denis",0,0,Viktoria Plzeň,CZE,False
+Group A,Czech Republic,Miroslav Koubek,FW,Patrik Schick,"Schick, Patrik",52,25,Bayer Leverkusen,GER,False
+Group A,Czech Republic,Miroslav Koubek,FW,Adam Hložek,"Hlozek, Adam",41,4,TSG Hoffenheim,GER,False
+Group A,Czech Republic,Miroslav Koubek,FW,Jan Kuchta,"Kuchta, Jan",30,3,Sparta Prague,CZE,False
+Group A,Czech Republic,Miroslav Koubek,FW,Tomáš Chorý,"Chory, Tomas",21,6,Slavia Prague,CZE,False
+Group A,Czech Republic,Miroslav Koubek,FW,Mojmír Chytil,"Chytil, Mojmir",21,6,Slavia Prague,CZE,False
+Group A,Czech Republic,Miroslav Koubek,FW,Christophe Kabongo,"Kabongo, Christophe",0,0,Mladá Boleslav,CZE,False
+Group A,Mexico,Javier Aguirre,GK,Guillermo Ochoa,"Ochoa, Guillermo",151,0,AEL Limassol,CYP,False
+Group A,Mexico,Javier Aguirre,GK,Raúl Rangel,"Rangel, Raul",12,0,Guadalajara,MEX,False
+Group A,Mexico,Javier Aguirre,GK,Carlos Acevedo,"Acevedo, Carlos",7,0,Santos Laguna,MEX,False
+Group A,Mexico,Javier Aguirre,GK,José Antonio Rodríguez,"Rodriguez, Jose Antonio",2,0,Tijuana,MEX,False
+Group A,Mexico,Javier Aguirre,GK,Carlos Moreno,"Moreno, Carlos",0,0,Pachuca,MEX,False
+Group A,Mexico,Javier Aguirre,GK,Alex Padilla,"Padilla, Alex",0,0,Athletic Bilbao,ESP,False
+Group A,Mexico,Javier Aguirre,DF,Jesús Gallardo,"Gallardo, Jesus",119,3,Toluca,MEX,False
+Group A,Mexico,Javier Aguirre,DF,César Montes,"Montes, Cesar",65,4,Lokomotiv Moscow,RUS,False
+Group A,Mexico,Javier Aguirre,DF,Jorge Sánchez,"Sanchez, Jorge",57,3,PAOK,GRE,False
+Group A,Mexico,Javier Aguirre,DF,Johan Vásquez,"Vasquez, Johan",44,1,Genoa,ITA,False
+Group A,Mexico,Javier Aguirre,DF,Israel Reyes,"Reyes, Israel",32,2,América,MEX,False
+Group A,Mexico,Javier Aguirre,DF,Jesús Alberto Angulo,"Angulo, Jesus Alberto",19,0,UANL,MEX,False
+Group A,Mexico,Javier Aguirre,DF,Julián Araujo,"Araujo, Julian",16,0,Celtic,SCO,False
+Group A,Mexico,Javier Aguirre,DF,Mateo Chávez,"Chavez, Mateo",8,0,AZ,NED,False
+Group A,Mexico,Javier Aguirre,DF,Víctor Guzmán,"Guzman, Victor",6,0,Monterrey,MEX,False
+Group A,Mexico,Javier Aguirre,DF,Richard Ledezma,"Ledezma, Richard",3,1,Guadalajara,MEX,False
+Group A,Mexico,Javier Aguirre,DF,Everardo López,"Lopez, Everardo",3,0,Toluca,MEX,False
+Group A,Mexico,Javier Aguirre,DF,Alejandro Gómez,"Gomez, Alejandro",2,0,Tijuana,MEX,False
+Group A,Mexico,Javier Aguirre,DF,Bryan González,"Gonzalez, Bryan",2,0,Guadalajara,MEX,False
+Group A,Mexico,Javier Aguirre,DF,Ramón Juárez,"Juarez, Ramon",2,0,América,MEX,False
+Group A,Mexico,Javier Aguirre,MF,Edson Álvarez,"Alvarez, Edson",96,7,Fenerbahçe,TUR,True
+Group A,Mexico,Javier Aguirre,MF,Orbelín Pineda,"Pineda, Orbelin",90,12,AEK Athens,GRE,False
+Group A,Mexico,Javier Aguirre,MF,Carlos Rodríguez,"Rodriguez, Carlos",67,0,Cruz Azul,MEX,False
+Group A,Mexico,Javier Aguirre,MF,Roberto Alvarado,"Alvarado, Roberto",66,5,Guadalajara,MEX,False
+Group A,Mexico,Javier Aguirre,MF,Luis Romo,"Romo, Luis",61,4,Guadalajara,MEX,False
+Group A,Mexico,Javier Aguirre,MF,Luis Chávez,"Chavez, Luis",43,4,Dynamo Moscow,RUS,False
+Group A,Mexico,Javier Aguirre,MF,Érick Sánchez,"Sanchez, Erick",38,3,América,MEX,False
+Group A,Mexico,Javier Aguirre,MF,Diego Lainez,"Lainez, Diego",33,3,UANL,MEX,False
+Group A,Mexico,Javier Aguirre,MF,Érik Lira,"Lira, Erik",23,0,Cruz Azul,MEX,False
+Group A,Mexico,Javier Aguirre,MF,Marcel Ruiz,"Ruiz, Marcel",17,0,Toluca,MEX,False
+Group A,Mexico,Javier Aguirre,MF,Efraín Álvarez,"Alvarez, Efrain",7,1,Guadalajara,MEX,False
+Group A,Mexico,Javier Aguirre,MF,Brian Gutiérrez,"Gutierrez, Brian",6,2,Guadalajara,MEX,False
+Group A,Mexico,Javier Aguirre,MF,Gilberto Mora,"Mora, Gilberto",6,0,Tijuana,MEX,False
+Group A,Mexico,Javier Aguirre,MF,Alexis Gutiérrez,"Gutierrez, Alexis",5,0,América,MEX,False
+Group A,Mexico,Javier Aguirre,MF,Obed Vargas,"Vargas, Obed",5,0,Atlético Madrid,ESP,False
+Group A,Mexico,Javier Aguirre,MF,Jesús Ricardo Angulo,"Angulo, Jesus Ricardo",3,1,Toluca,MEX,False
+Group A,Mexico,Javier Aguirre,MF,Kevin Castañeda,"Castaneda, Kevin",3,0,Tijuana,MEX,False
+Group A,Mexico,Javier Aguirre,MF,Jordán Carrillo,"Carrillo, Jordan",2,0,UNAM,MEX,False
+Group A,Mexico,Javier Aguirre,MF,Álvaro Fidalgo,"Fidalgo, Alvaro",2,0,Real Betis,ESP,False
+Group A,Mexico,Javier Aguirre,MF,Jorge Ruvalcaba,"Ruvalcaba, Jorge",1,0,New York Red Bulls,USA,False
+Group A,Mexico,Javier Aguirre,MF,Alexéi Domínguez,"Dominguez, Alexei",0,0,Pachuca,MEX,False
+Group A,Mexico,Javier Aguirre,MF,Jeremy Márquez,"Marquez, Jeremy",0,0,Cruz Azul,MEX,False
+Group A,Mexico,Javier Aguirre,MF,Elías Montiel,"Montiel, Elias",0,0,Pachuca,MEX,False
+Group A,Mexico,Javier Aguirre,FW,Raúl Jiménez,"Jimenez, Raul",123,44,Fulham,ENG,False
+Group A,Mexico,Javier Aguirre,FW,Alexis Vega,"Vega, Alexis",50,7,Toluca,MEX,False
+Group A,Mexico,Javier Aguirre,FW,Santiago Giménez,"Gimenez, Santiago",46,6,Milan,ITA,False
+Group A,Mexico,Javier Aguirre,FW,César Huerta,"Huerta, Cesar",25,3,Anderlecht,BEL,False
+Group A,Mexico,Javier Aguirre,FW,Julián Quiñones,"Quinones, Julian",20,2,Al-Qadsiah,KSA,False
+Group A,Mexico,Javier Aguirre,FW,Guillermo Martínez,"Martinez, Guillermo",10,3,UNAM,MEX,False
+Group A,Mexico,Javier Aguirre,FW,Germán Berterame,"Berterame, German",9,2,Inter Miami CF,USA,False
+Group A,Mexico,Javier Aguirre,FW,Armando González,"Gonzalez, Armando",7,1,Guadalajara,MEX,False
+Group A,South Africa,,GK,Ronwen Williams,"Williams, Ronwen",62,0,Mamelodi Sundowns,RSA,True
+Group A,South Africa,,GK,Ricardo Goss,"Goss, Ricardo",4,0,Siwelele,RSA,False
+Group A,South Africa,,GK,Sipho Chaine,"Chaine, Sipho",3,0,Orlando Pirates,RSA,False
+Group A,South Africa,,DF,Aubrey Modiba,"Modiba, Aubrey",44,3,Mamelodi Sundowns,RSA,False
+Group A,South Africa,,DF,Khuliso Mudau,"Mudau, Khuliso",32,1,Mamelodi Sundowns,RSA,False
+Group A,South Africa,,DF,Nkosinathi Sibisi,"Sibisi, Nkosinathi",19,0,Orlando Pirates,RSA,False
+Group A,South Africa,,DF,Mbekezeli Mbokazi,"Mbokazi, Mbekezeli",10,1,Chicago Fire FC,USA,False
+Group A,South Africa,,DF,Ime Okon,"Okon, Ime",7,1,Hannover 96,GER,False
+Group A,South Africa,,DF,Samukele Kabini,"Kabini, Samukele",5,0,Molde,NOR,False
+Group A,South Africa,,DF,Khulumani Ndamane,"Ndamane, Khulumani",5,0,Mamelodi Sundowns,RSA,False
+Group A,South Africa,,DF,Thabang Matuludi,"Matuludi, Thabang",2,0,Polokwane City,RSA,False
+Group A,South Africa,,DF,Kamogelo Sebelebele,"Sebelebele, Kamogelo",2,0,Orlando Pirates,RSA,False
+Group A,South Africa,,DF,Bradley Cross,"Cross, Bradley",0,0,Kaizer Chiefs,RSA,False
+Group A,South Africa,,DF,Olwethu Makhanya,"Makhanya, Olwethu",0,0,Philadelphia Union,USA,False
+Group A,South Africa,,MF,Teboho Mokoena,"Mokoena, Teboho",51,9,Mamelodi Sundowns,RSA,False
+Group A,South Africa,,MF,Sphephelo Sithole,"Sithole, Sphephelo",27,1,Tondela,POR,False
+Group A,South Africa,,MF,Thalente Mbatha,"Mbatha, Thalente",14,3,Orlando Pirates,RSA,False
+Group A,South Africa,,MF,Jayden Adams,"Adams, Jayden",4,0,Mamelodi Sundowns,RSA,False
+Group A,South Africa,,FW,Themba Zwane,"Zwane, Themba",53,12,Mamelodi Sundowns,RSA,False
+Group A,South Africa,,FW,Lyle Foster,"Foster, Lyle",26,10,Burnley,ENG,False
+Group A,South Africa,,FW,Evidence Makgopa,"Makgopa, Evidence",26,6,Orlando Pirates,RSA,False
+Group A,South Africa,,FW,Oswin Appollis,"Appollis, Oswin",25,8,Orlando Pirates,RSA,False
+Group A,South Africa,,FW,Iqraam Rayners,"Rayners, Iqraam",13,4,Mamelodi Sundowns,RSA,False
+Group A,South Africa,,FW,Relebohile Mofokeng,"Mofokeng, Relebohile",12,0,Orlando Pirates,RSA,False
+Group A,South Africa,,FW,Thapelo Maseko,"Maseko, Thapelo",9,1,AEL Limassol,CYP,False
+Group A,South Africa,,FW,Tshepang Moremi,"Moremi, Tshepang",9,1,Orlando Pirates,RSA,False
+Group A,South Korea,Hong Myung-bo,GK,Kim Seung-gyu,"Kim, Seung-gyu",85,0,FC Tokyo,JPN,False
+Group A,South Korea,Hong Myung-bo,GK,Jo Hyeon-woo,"Jo, Hyeon-woo",47,0,Ulsan HD,KOR,False
+Group A,South Korea,Hong Myung-bo,GK,Song Bum-keun,"Song, Bum-keun",2,0,Jeonbuk Hyundai Motors,KOR,False
+Group A,South Korea,Hong Myung-bo,DF,Kim Min-jae,"Kim, Min-jae",77,4,Bayern Munich,GER,False
+Group A,South Korea,Hong Myung-bo,DF,Kim Moon-hwan,"Kim, Moon-hwan",34,0,Daejeon Hana Citizen,KOR,False
+Group A,South Korea,Hong Myung-bo,DF,Seol Young-woo,"Seol, Young-woo",32,0,Red Star Belgrade,SRB,False
+Group A,South Korea,Hong Myung-bo,DF,Cho Yu-min,"Cho, Yu-min",18,0,Sharjah,UAE,False
+Group A,South Korea,Hong Myung-bo,DF,Lee Tae-seok,"Lee, Tae-seok",14,1,Austria Wien,AUT,False
+Group A,South Korea,Hong Myung-bo,DF,Park Jin-seob,"Park, Jin-seob",12,1,Zhejiang FC,CHN,False
+Group A,South Korea,Hong Myung-bo,DF,Kim Tae-hyeon,"Kim, Tae-hyeon",7,0,Kashima Antlers,JPN,False
+Group A,South Korea,Hong Myung-bo,DF,Lee Han-beom,"Lee, Han-beom",6,0,Midtjylland,DEN,False
+Group A,South Korea,Hong Myung-bo,DF,Jens Castrop,"Castrop, Jens",5,0,Borussia Mönchengladbach,GER,False
+Group A,South Korea,Hong Myung-bo,DF,Lee Ki-hyuk,"Lee, Ki-hyuk",1,0,Gangwon FC,KOR,False
+Group A,South Korea,Hong Myung-bo,MF,Lee Jae-sung,"Lee, Jae-sung",103,15,Mainz 05,GER,False
+Group A,South Korea,Hong Myung-bo,MF,Hwang Hee-chan,"Hwang, Hee-chan",77,16,Wolverhampton Wanderers,ENG,False
+Group A,South Korea,Hong Myung-bo,MF,Hwang In-beom,"Hwang, In-beom",71,6,Feyenoord,NED,False
+Group A,South Korea,Hong Myung-bo,MF,Lee Kang-in,"Lee, Kang-in",46,11,Paris Saint-Germain,FRA,False
+Group A,South Korea,Hong Myung-bo,MF,Paik Seung-ho,"Paik, Seung-ho",25,3,Birmingham City,ENG,False
+Group A,South Korea,Hong Myung-bo,MF,Kim Jin-gyu,"Kim, Jin-gyu",20,3,Jeonbuk Hyundai Motors,KOR,False
+Group A,South Korea,Hong Myung-bo,MF,Lee Dong-gyeong,"Lee, Dong-gyeong",16,3,Ulsan HD,KOR,False
+Group A,South Korea,Hong Myung-bo,MF,Bae Jun-ho,"Bae, Jun-ho",12,2,Stoke City,ENG,False
+Group A,South Korea,Hong Myung-bo,MF,Eom Ji-sung,"Eom, Ji-sung",8,2,Swansea City,WAL,False
+Group A,South Korea,Hong Myung-bo,MF,Yang Hyun-jun,"Yang, Hyun-jun",8,0,Celtic,SCO,False
+Group A,South Korea,Hong Myung-bo,FW,Son Heung-min,"Son, Heung-min",142,54,Los Angeles FC,USA,True
+Group A,South Korea,Hong Myung-bo,FW,Cho Gue-sung,"Cho, Gue-sung",42,10,Midtjylland,DEN,False
+Group A,South Korea,Hong Myung-bo,FW,Oh Hyeon-gyu,"Oh, Hyeon-gyu",26,6,Beşiktaş,TUR,False
+Group B,Bosnia and Herzegovina,Sergej Barbarez,GK,Nikola Vasilj,"Vasilj, Nikola",25,0,FC St. Pauli,GER,False
+Group B,Bosnia and Herzegovina,Sergej Barbarez,GK,Martin Zlomislić,"Zlomislic, Martin",2,0,Rijeka,CRO,False
+Group B,Bosnia and Herzegovina,Sergej Barbarez,GK,Osman Hadžikić,"Hadzikic, Osman",0,0,Slaven Belupo,CRO,False
+Group B,Bosnia and Herzegovina,Sergej Barbarez,DF,Sead Kolašinac,"Kolasinac, Sead",64,0,Atalanta,ITA,False
+Group B,Bosnia and Herzegovina,Sergej Barbarez,DF,Dennis Hadžikadunić,"Hadzikadunic, Dennis",30,0,Sampdoria,ITA,False
+Group B,Bosnia and Herzegovina,Sergej Barbarez,DF,Amar Dedić,"Dedic, Amar",26,1,Benfica,POR,False
+Group B,Bosnia and Herzegovina,Sergej Barbarez,DF,Nikola Katić,"Katic, Nikola",15,1,Schalke 04,GER,False
+Group B,Bosnia and Herzegovina,Sergej Barbarez,DF,Tarik Muharemović,"Muharemovic, Tarik",12,1,Sassuolo,ITA,False
+Group B,Bosnia and Herzegovina,Sergej Barbarez,DF,Nihad Mujakić,"Mujakic, Nihad",10,1,Gaziantep,TUR,False
+Group B,Bosnia and Herzegovina,Sergej Barbarez,DF,Stjepan Radeljić,"Radeljic, Stjepan",4,0,Rijeka,CRO,False
+Group B,Bosnia and Herzegovina,Sergej Barbarez,DF,Nidal Čelik,"Celik, Nidal",0,0,Lens,FRA,False
+Group B,Bosnia and Herzegovina,Sergej Barbarez,MF,Amir Hadžiahmetović,"Hadziahmetovic, Amir",34,0,Hull City,ENG,False
+Group B,Bosnia and Herzegovina,Sergej Barbarez,MF,Benjamin Tahirović,"Tahirovic, Benjamin",26,2,Brøndby,DEN,False
+Group B,Bosnia and Herzegovina,Sergej Barbarez,MF,Armin Gigović,"Gigovic, Armin",18,1,Young Boys,SUI,False
+Group B,Bosnia and Herzegovina,Sergej Barbarez,MF,Dženis Burnić,"Burnic, Dzenis",18,0,Karlsruher SC,GER,False
+Group B,Bosnia and Herzegovina,Sergej Barbarez,MF,Ivan Bašić,"Basic, Ivan",15,0,Astana,KAZ,False
+Group B,Bosnia and Herzegovina,Sergej Barbarez,MF,Esmir Bajraktarević,"Bajraktarevic, Esmir",14,1,PSV Eindhoven,NED,False
+Group B,Bosnia and Herzegovina,Sergej Barbarez,MF,Amar Memić,"Memic, Amar",11,1,Viktoria Plzeň,CZE,False
+Group B,Bosnia and Herzegovina,Sergej Barbarez,MF,Ivan Šunjić,"Sunjic, Ivan",11,0,Pafos,CYP,False
+Group B,Bosnia and Herzegovina,Sergej Barbarez,MF,Kerim Alajbegović,"Alajbegovic, Kerim",8,1,Red Bull Salzburg,AUT,False
+Group B,Bosnia and Herzegovina,Sergej Barbarez,MF,Ermin Mahmić,"Mahmic, Ermin",0,0,Slovan Liberec,CZE,False
+Group B,Bosnia and Herzegovina,Sergej Barbarez,FW,Edin Džeko,"Dzeko, Edin",148,73,Schalke 04,GER,True
+Group B,Bosnia and Herzegovina,Sergej Barbarez,FW,Ermedin Demirović,"Demirovic, Ermedin",38,4,VfB Stuttgart,GER,False
+Group B,Bosnia and Herzegovina,Sergej Barbarez,FW,Samed Baždar,"Bazdar, Samed",11,1,Jagiellonia Białystok,POL,False
+Group B,Bosnia and Herzegovina,Sergej Barbarez,FW,Haris Tabaković,"Tabakovic, Haris",10,4,Borussia Mönchengladbach,GER,False
+Group B,Bosnia and Herzegovina,Sergej Barbarez,FW,Jovo Lukić,"Lukic, Jovo",1,0,Universitatea Cluj,ROU,False
+Group B,Canada,,GK,Maxime Crépeau,"Crepeau, Maxime",30,0,Orlando City SC,USA,False
+Group B,Canada,,GK,Dayne St. Clair,"St Clair, Dayne",19,0,Inter Miami CF,USA,False
+Group B,Canada,,GK,Owen Goodman,"Goodman, Owen",0,0,Barnsley,ENG,False
+Group B,Canada,,DF,Richie Laryea,"Laryea, Richie",73,1,Toronto FC,CAN,False
+Group B,Canada,,DF,Alphonso Davies,"Davies, Alphonso",58,15,Bayern Munich,GER,True
+Group B,Canada,,DF,Alistair Johnston,"Johnston, Alistair",56,1,Celtic,SCO,False
+Group B,Canada,,DF,Derek Cornelius,"Cornelius, Derek",42,1,Rangers,SCO,False
+Group B,Canada,,DF,Moïse Bombito,"Bombito, Moise",19,0,Nice,FRA,False
+Group B,Canada,,DF,Niko Sigur,"Sigur, Niko",17,2,Hajduk Split,CRO,False
+Group B,Canada,,DF,Joel Waterman,"Waterman, Joel",17,0,Chicago Fire FC,USA,False
+Group B,Canada,,DF,Luc de Fougerolles,"Fougerolles, Luc de",11,0,Dender,BEL,False
+Group B,Canada,,DF,Zorhan Bassong,"Bassong, Zorhan",7,0,Sporting Kansas City,USA,False
+Group B,Canada,,DF,Jamie Knight-Lebel,"Knight-Lebel, Jamie",3,0,Swindon Town,ENG,False
+Group B,Canada,,DF,Ralph Priso,"Priso, Ralph",2,0,Vancouver Whitecaps FC,CAN,False
+Group B,Canada,,DF,Alfie Jones,"Jones, Alfie",1,0,Middlesbrough,ENG,False
+Group B,Canada,,MF,Jonathan Osorio,"Osorio, Jonathan",89,9,Toronto FC,CAN,False
+Group B,Canada,,MF,Tajon Buchanan,"Buchanan, Tajon",58,8,Villarreal,ESP,False
+Group B,Canada,,MF,Stephen Eustáquio,"Eustaquio, Stephen",54,4,Los Angeles FC,USA,False
+Group B,Canada,,MF,Liam Millar,"Millar, Liam",39,1,Hull City,ENG,False
+Group B,Canada,,MF,Ismaël Koné,"Kone, Ismael",38,4,Sassuolo,ITA,False
+Group B,Canada,,MF,Jacob Shaffelburg,"Shaffelburg, Jacob",31,6,Los Angeles FC,USA,False
+Group B,Canada,,MF,Ali Ahmed,"Ahmed, Ali",24,1,Norwich City,ENG,False
+Group B,Canada,,MF,Mathieu Choinière,"Choiniere, Mathieu",22,0,Los Angeles FC,USA,False
+Group B,Canada,,MF,Nathan Saliba,"Saliba, Nathan",13,2,Anderlecht,BEL,False
+Group B,Canada,,MF,Jayden Nelson,"Nelson, Jayden",12,2,Austin FC,USA,False
+Group B,Canada,,MF,Marcelo Flores,"Flores, Marcelo",2,0,UANL,MEX,False
+Group B,Canada,,FW,Cyle Larin,"Larin, Cyle",88,30,Southampton,ENG,False
+Group B,Canada,,FW,Jonathan David,"David, Jonathan",75,39,Juventus,ITA,False
+Group B,Canada,,FW,Tani Oluwaseyi,"Oluwaseyi, Tani",22,2,Villarreal,ESP,False
+Group B,Canada,,FW,Promise David,"David, Promise",8,3,Union Saint-Gilloise,BEL,False
+Group B,Canada,,FW,Jacen Russell-Rowe,"Russell-Rowe, Jacen",8,0,Toulouse,FRA,False
+Group B,Canada,,FW,Daniel Jebbison,"Jebbison, Daniel",7,0,Preston North End,ENG,False
+Group B,Qatar,,GK,Meshaal Barsham,"Barsham, Meshaal",52,0,Al-Sadd,QAT,False
+Group B,Qatar,,GK,Salah Zakaria,"Zakaria, Salah",8,0,Al-Duhail,QAT,False
+Group B,Qatar,,GK,Mahmud Abunada,"Abunada, Mahmud",4,0,Al-Rayyan,QAT,False
+Group B,Qatar,,GK,Shehab Ellethy,"Ellethy, Shehab",1,0,Al-Shahaniya,QAT,False
+Group B,Qatar,,DF,Boualem Khoukhi,"Khoukhi, Boualem",115,20,Al-Sadd,QAT,False
+Group B,Qatar,,DF,Pedro Miguel,Pedro Miguel,98,3,Al-Sadd,QAT,False
+Group B,Qatar,,DF,Homam Ahmed,"Ahmed, Homam",67,3,Cultural Leonesa,ESP,False
+Group B,Qatar,,DF,Lucas Mendes,"Mendes, Lucas",25,1,Al-Wakrah,QAT,False
+Group B,Qatar,,DF,Sultan Al-Brake,"Brake, Sultan",16,0,Al-Duhail,QAT,False
+Group B,Qatar,,DF,Al-Hashmi Al-Hussain,"Hussain, Al-Hashmi",7,0,Al-Arabi,QAT,False
+Group B,Qatar,,DF,Ayoub Al-Oui,"Oui, Ayoub",5,0,Al-Gharafa,QAT,False
+Group B,Qatar,,DF,Issa Laye,"Laye, Issa",3,0,Al-Arabi,QAT,False
+Group B,Qatar,,DF,Rayyan Al-Ali,"Ali, Rayyan",1,0,Al-Gharafa,QAT,False
+Group B,Qatar,,MF,Abdulaziz Hatem,"Hatem, Abdulaziz",117,11,Al-Rayyan,QAT,False
+Group B,Qatar,,MF,Karim Boudiaf,"Boudiaf, Karim",117,5,Al-Duhail,QAT,False
+Group B,Qatar,,MF,Assim Madibo,"Madibo, Assim",50,0,Al-Wakrah,QAT,False
+Group B,Qatar,,MF,Ahmed Fathy,"Fathy, Ahmed",47,0,Al-Arabi,QAT,False
+Group B,Qatar,,MF,Jassem Gaber,"Gaber, Jassem",31,1,Al-Rayyan,QAT,False
+Group B,Qatar,,MF,Mohamed Al-Mannai,"Mannai, Mohamed",9,0,Al-Shamal,QAT,False
+Group B,Qatar,,MF,Tahsin Jamshid,"Jamshid, Tahsin",2,0,Al-Duhail,QAT,False
+Group B,Qatar,,FW,Hassan Al-Haydos,"Haydos, Hassan",185,41,Al-Sadd,QAT,True
+Group B,Qatar,,FW,Akram Afif,"Afif, Akram",124,39,Al-Sadd,QAT,False
+Group B,Qatar,,FW,Almoez Ali,"Ali, Almoez",115,55,Al-Duhail,QAT,False
+Group B,Qatar,,FW,Mohammed Muntari,"Muntari, Mohammed",67,16,Al-Gharafa,QAT,False
+Group B,Qatar,,FW,Ahmed Alaaeldin,"Alaaeldin, Ahmed",67,9,Al-Rayyan,QAT,False
+Group B,Qatar,,FW,Yusuf Abdurisag,"Abdurisag, Yusuf",38,3,Al-Wakrah,QAT,False
+Group B,Qatar,,FW,Edmilson Junior,Edmilson Junior,15,0,Al-Duhail,QAT,False
+Group B,Qatar,,FW,Ahmed Al-Ganehi,"Ganehi, Ahmed",13,1,Al-Gharafa,QAT,False
+Group B,Switzerland,Murat Yakin,GK,Gregor Kobel,"Kobel, Gregor",20,0,Borussia Dortmund,GER,False
+Group B,Switzerland,Murat Yakin,DF,Miro Muheim,"Muheim, Miro",8,0,Hamburger SV,GER,False
+Group B,Switzerland,Murat Yakin,DF,Silvan Widmer,"Widmer, Silvan",58,5,Mainz 05,GER,False
+Group B,Switzerland,Murat Yakin,DF,Nico Elvedi,"Elvedi, Nico",65,3,Borussia Mönchengladbach,GER,False
+Group B,Switzerland,Murat Yakin,DF,Manuel Akanji,"Akanji, Manuel",79,4,Inter Milan,ITA,False
+Group B,Switzerland,Murat Yakin,MF,Denis Zakaria,"Zakaria, Denis",63,3,Monaco,FRA,False
+Group B,Switzerland,Murat Yakin,FW,Breel Embolo,"Embolo, Breel",85,23,Rennes,FRA,False
+Group B,Switzerland,Murat Yakin,MF,Remo Freuler,"Freuler, Remo",86,11,Bologna,ITA,False
+Group B,Switzerland,Murat Yakin,MF,Johan Manzambi,"Manzambi, Johan",10,3,SC Freiburg,GER,False
+Group B,Switzerland,Murat Yakin,MF,Granit Xhaka,"Xhaka, Granit",144,16,Sunderland,ENG,True
+Group B,Switzerland,Murat Yakin,FW,Dan Ndoye,"Ndoye, Dan",29,6,Nottingham Forest,ENG,False
+Group B,Switzerland,Murat Yakin,GK,Yvon Mvogo,"Mvogo, Yvon",12,0,Lorient,FRA,False
+Group B,Switzerland,Murat Yakin,DF,Ricardo Rodriguez,"Rodriguez, Ricardo",136,9,Real Betis,ESP,False
+Group B,Switzerland,Murat Yakin,MF,Ardon Jashari,"Jashari, Ardon",6,0,Milan,ITA,False
+Group B,Switzerland,Murat Yakin,MF,Djibril Sow,"Sow, Djibril",50,0,Sevilla,ESP,False
+Group B,Switzerland,Murat Yakin,MF,Christian Fassnacht,"Fassnacht, Christian",21,4,Young Boys,SUI,False
+Group B,Switzerland,Murat Yakin,FW,Rubén Vargas,"Vargas, Ruben",60,11,Sevilla,ESP,False
+Group B,Switzerland,Murat Yakin,DF,Eray Cömert,"Comert, Eray",20,0,Valencia,ESP,False
+Group B,Switzerland,Murat Yakin,FW,Noah Okafor,"Okafor, Noah",24,2,Leeds United,ENG,False
+Group B,Switzerland,Murat Yakin,MF,Michel Aebischer,"Aebischer, Michel",38,2,Pisa,ITA,False
+Group B,Switzerland,Murat Yakin,GK,Marvin Keller,"Keller, Marvin",0,0,Young Boys,SUI,False
+Group B,Switzerland,Murat Yakin,MF,Fabian Rieder,"Rieder, Fabian",27,1,FC Augsburg,GER,False
+Group B,Switzerland,Murat Yakin,FW,Zeki Amdouni,"Amdouni, Zeki",27,11,Burnley,ENG,False
+Group B,Switzerland,Murat Yakin,DF,Aurèle Amenda,"Amenda, Aurele",6,0,Eintracht Frankfurt,GER,False
+Group B,Switzerland,Murat Yakin,DF,Luca Jaquez,"Jaquez, Luca",2,0,VfB Stuttgart,GER,False
+Group B,Switzerland,Murat Yakin,FW,Cedric Itten,"Itten, Cedric",13,5,Fortuna Düsseldorf,GER,False
+Group C,Brazil,,GK,Alisson,Alisson,76,0,Liverpool,ENG,False
+Group C,Brazil,,GK,Ederson,Ederson,31,0,Fenerbahçe,TUR,False
+Group C,Brazil,,GK,Weverton,Weverton,10,0,Grêmio,BRA,False
+Group C,Brazil,,DF,Marquinhos,Marquinhos,104,7,Paris Saint-Germain,FRA,False
+Group C,Brazil,,DF,Danilo Luiz,Danilo Luiz,68,1,Flamengo,BRA,False
+Group C,Brazil,,DF,Alex Sandro,Alex Sandro,43,2,Flamengo,BRA,False
+Group C,Brazil,,DF,Gabriel Magalhães,"Magalhaes, Gabriel",17,1,Arsenal,ENG,False
+Group C,Brazil,,DF,Bremer,Bremer,6,1,Juventus,ITA,False
+Group C,Brazil,,DF,Wesley,Wesley,6,0,Roma,ITA,False
+Group C,Brazil,,DF,Roger Ibañez,"Ibanez, Roger",5,0,Al-Ahli,KSA,False
+Group C,Brazil,,DF,Douglas Santos,"Santos, Douglas",5,0,Zenit Saint Petersburg,RUS,False
+Group C,Brazil,,DF,Léo Pereira,"Pereira, Leo",2,0,Flamengo,BRA,False
+Group C,Brazil,,MF,Casemiro,Casemiro,84,8,Manchester United,ENG,True
+Group C,Brazil,,MF,Lucas Paquetá,"Paqueta, Lucas",61,12,Flamengo,BRA,False
+Group C,Brazil,,MF,Bruno Guimarães,"Guimaraes, Bruno",41,2,Newcastle United,ENG,False
+Group C,Brazil,,MF,Fabinho,Fabinho,31,0,Al-Ittihad,KSA,False
+Group C,Brazil,,MF,Danilo Santos,Danilo Santos,2,1,Botafogo,BRA,False
+Group C,Brazil,,FW,Neymar,Neymar,128,79,Santos,BRA,False
+Group C,Brazil,,FW,Vinícius Júnior,Vinicius Junior,47,8,Real Madrid,ESP,False
+Group C,Brazil,,FW,Raphinha,Raphinha,37,11,Barcelona,ESP,False
+Group C,Brazil,,FW,Gabriel Martinelli,"Martinelli, Gabriel",22,4,Arsenal,ENG,False
+Group C,Brazil,,FW,Matheus Cunha,"Cunha, Matheus",21,1,Manchester United,ENG,False
+Group C,Brazil,,FW,Endrick,Endrick,15,3,Lyon,FRA,False
+Group C,Brazil,,FW,Luiz Henrique,Luiz Henrique,13,2,Zenit Saint Petersburg,RUS,False
+Group C,Brazil,,FW,Igor Thiago,Igor Thiago,2,1,Brentford,ENG,False
+Group C,Brazil,,FW,Rayan,Rayan,1,0,Bournemouth,ENG,False
+Group C,Haiti,,GK,Johny Placide,"Placide, Johny",79,0,Bastia,FRA,True
+Group C,Haiti,,GK,Alexandre Pierre,"Pierre, Alexandre",14,0,Sochaux,FRA,False
+Group C,Haiti,,GK,Josué Duverger,"Duverger, Josue",6,0,Cosmos Koblenz,GER,False
+Group C,Haiti,,DF,Ricardo Adé,"Ade, Ricardo",57,2,LDU Quito,ECU,False
+Group C,Haiti,,DF,Carlens Arcus,"Arcus, Carlens",51,1,Angers,FRA,False
+Group C,Haiti,,DF,Martin Expérience,"Experience, Martin",19,0,Nancy,FRA,False
+Group C,Haiti,,DF,Jean-Kévin Duverne,"Duverne, Jean-Kevin",15,1,Gent,BEL,False
+Group C,Haiti,,DF,Duke Lacroix,"Lacroix, Duke",14,2,Colorado Springs Switchbacks,USA,False
+Group C,Haiti,,DF,Wilguens Paugain,"Paugain, Wilguens",6,0,Zulte Waregem,BEL,False
+Group C,Haiti,,DF,Hannes Delcroix,"Delcroix, Hannes",5,0,Lugano,SUI,False
+Group C,Haiti,,DF,Keeto Thermoncy,"Thermoncy, Keeto",1,0,Young Boys,SUI,False
+Group C,Haiti,,MF,Leverton Pierre,"Pierre, Leverton",33,0,Vizela,POR,False
+Group C,Haiti,,MF,Danley Jean Jacques,"Jean Jacques, Danley",28,6,Philadelphia Union,USA,False
+Group C,Haiti,,MF,Carl Sainté,"Sainte, Carl",25,0,El Paso Locomotive FC,USA,False
+Group C,Haiti,,MF,Jean-Ricner Bellegarde,"Bellegarde, Jean-Ricner",8,0,Wolverhampton Wanderers,ENG,False
+Group C,Haiti,,MF,Woodensky Pierre,"Pierre, Woodensky",1,0,Violette,HAI,False
+Group C,Haiti,,MF,Dominique Simon,"Simon, Dominique",0,0,Tatran Prešov,SVK,False
+Group C,Haiti,,FW,Duckens Nazon,"Nazon, Duckens",76,44,Esteghlal,IRN,False
+Group C,Haiti,,FW,Frantzdy Pierrot,"Pierrot, Frantzdy",49,33,Çaykur Rizespor,TUR,False
+Group C,Haiti,,FW,Derrick Etienne Jr.,"Etienne, Derrick Jr",46,8,Toronto FC,CAN,False
+Group C,Haiti,,FW,Louicius Deedson,"Deedson, Louicius",30,10,FC Dallas,USA,False
+Group C,Haiti,,FW,Ruben Providence,"Providence, Ruben",13,2,Almere City,NED,False
+Group C,Haiti,,FW,Josué Casimir,"Casimir, Josue",5,0,Auxerre,FRA,False
+Group C,Haiti,,FW,Yassin Fortuné,"Fortune, Yassin",3,0,Vizela,POR,False
+Group C,Haiti,,FW,Wilson Isidor,"Isidor, Wilson",2,1,Sunderland,ENG,False
+Group C,Haiti,,FW,Lenny Joseph,"Joseph, Lenny",0,0,Ferencváros,HUN,False
+Group C,Morocco,,GK,Yassine Bounou,"Bounou, Yassine",89,0,Al-Hilal,KSA,False
+Group C,Morocco,,GK,Munir Mohamedi,"Mohamedi, Munir",51,0,RS Berkane,MAR,False
+Group C,Morocco,,GK,Ahmed Reda Tagnaouti,"Tagnaouti, Ahmed Reda",3,0,AS FAR,MAR,False
+Group C,Morocco,,DF,Achraf Hakimi,"Hakimi, Achraf",95,11,Paris Saint-Germain,FRA,True
+Group C,Morocco,,DF,Nayef Aguerd,"Aguerd, Nayef",64,2,Marseille,FRA,False
+Group C,Morocco,,DF,Noussair Mazraoui,"Mazraoui, Noussair",43,2,Manchester United,ENG,False
+Group C,Morocco,,DF,Youssef Belammari,"Belammari, Youssef",16,0,Al Ahly,EGY,False
+Group C,Morocco,,DF,Anass Salah-Eddine,"Salah-Eddine, Anass",8,0,PSV Eindhoven,NED,False
+Group C,Morocco,,DF,Chadi Riad,"Riad, Chadi",4,1,Crystal Palace,ENG,False
+Group C,Morocco,,DF,Issa Diop,"Diop, Issa",2,0,Fulham,ENG,False
+Group C,Morocco,,DF,Zakaria El Ouahdi,"Ouahdi, Zakaria",2,0,Genk,BEL,False
+Group C,Morocco,,DF,Redouane Halhal,"Halhal, Redouane",1,0,Mechelen,BEL,False
+Group C,Morocco,,MF,Sofyan Amrabat,"Amrabat, Sofyan",73,0,Real Betis,ESP,False
+Group C,Morocco,,MF,Azzedine Ounahi,"Ounahi, Azzedine",47,9,Girona,ESP,False
+Group C,Morocco,,MF,Bilal El Khannouss,"Khannouss, Bilal",35,3,VfB Stuttgart,GER,False
+Group C,Morocco,,MF,Ismael Saibari,"Saibari, Ismael",28,7,PSV Eindhoven,NED,False
+Group C,Morocco,,MF,Neil El Aynaoui,"Aynaoui, Neil",15,2,Roma,ITA,False
+Group C,Morocco,,MF,Samir El Mourabet,"Mourabet, Samir",2,0,Strasbourg,FRA,False
+Group C,Morocco,,MF,Ayyoub Bouaddi,"Bouaddi, Ayyoub",1,0,Lille,FRA,False
+Group C,Morocco,,FW,Ayoub El Kaabi,"Kaabi, Ayoub",69,34,Olympiacos,GRE,False
+Group C,Morocco,,FW,Soufiane Rahimi,"Rahimi, Soufiane",35,11,Al Ain,UAE,False
+Group C,Morocco,,FW,Abde Ezzalzouli,"Ezzalzouli, Abde",35,2,Real Betis,ESP,False
+Group C,Morocco,,FW,Brahim Díaz,"Diaz, Brahim",24,13,Real Madrid,ESP,False
+Group C,Morocco,,FW,Chemsdine Talbi,"Talbi, Chemsdine",5,0,Sunderland,ENG,False
+Group C,Morocco,,FW,Gessime Yassine,"Yassine, Gessime",3,0,Strasbourg,FRA,False
+Group C,Morocco,,FW,Ayoube Amaimouni,"Amaimouni, Ayoube",0,0,Eintracht Frankfurt,GER,False
+Group C,Scotland,Steve Clarke,GK,Craig Gordon,"Gordon, Craig",83,0,Heart of Midlothian,SCO,False
+Group C,Scotland,Steve Clarke,GK,Angus Gunn,"Gunn, Angus",21,0,Nottingham Forest,ENG,False
+Group C,Scotland,Steve Clarke,GK,Liam Kelly,"Kelly, Liam",2,0,Rangers,SCO,False
+Group C,Scotland,Steve Clarke,DF,Andy Robertson,"Robertson, Andy",92,4,Liverpool,ENG,True
+Group C,Scotland,Steve Clarke,DF,Grant Hanley,"Hanley, Grant",66,2,Hibernian,SCO,False
+Group C,Scotland,Steve Clarke,DF,Kieran Tierney,"Tierney, Kieran",55,2,Celtic,SCO,False
+Group C,Scotland,Steve Clarke,DF,Scott McKenna,"Mckenna, Scott",49,1,Dinamo Zagreb,CRO,False
+Group C,Scotland,Steve Clarke,DF,Jack Hendry,"Hendry, Jack",37,3,Al-Ettifaq,KSA,False
+Group C,Scotland,Steve Clarke,DF,Nathan Patterson,"Patterson, Nathan",25,1,Everton,ENG,False
+Group C,Scotland,Steve Clarke,DF,Anthony Ralston,"Ralston, Anthony",25,1,Celtic,SCO,False
+Group C,Scotland,Steve Clarke,DF,John Souttar,"Souttar, John",22,2,Rangers,SCO,False
+Group C,Scotland,Steve Clarke,DF,Aaron Hickey,"Hickey, Aaron",19,0,Brentford,ENG,False
+Group C,Scotland,Steve Clarke,DF,Dominic Hyam,"Hyam, Dominic",2,0,Wrexham,WAL,False
+Group C,Scotland,Steve Clarke,MF,John McGinn,"Mcginn, John",85,20,Aston Villa,ENG,False
+Group C,Scotland,Steve Clarke,MF,Scott McTominay,"Mctominay, Scott",69,14,Napoli,ITA,False
+Group C,Scotland,Steve Clarke,MF,Ryan Christie,"Christie, Ryan",66,9,Bournemouth,ENG,False
+Group C,Scotland,Steve Clarke,MF,Kenny McLean,"Mclean, Kenny",56,3,Norwich City,ENG,False
+Group C,Scotland,Steve Clarke,MF,Billy Gilmour,"Gilmour, Billy",45,2,Napoli,ITA,False
+Group C,Scotland,Steve Clarke,MF,Lewis Ferguson,"Ferguson, Lewis",23,1,Bologna,ITA,False
+Group C,Scotland,Steve Clarke,MF,Ben Gannon-Doak,"Gannon-Doak, Ben",12,1,Bournemouth,ENG,False
+Group C,Scotland,Steve Clarke,MF,Findlay Curtis,"Curtis, Findlay",1,0,Kilmarnock,SCO,False
+Group C,Scotland,Steve Clarke,FW,Lyndon Dykes,"Dykes, Lyndon",50,10,Charlton Athletic,ENG,False
+Group C,Scotland,Steve Clarke,FW,Ché Adams,"Adams, Che",46,11,Torino,ITA,False
+Group C,Scotland,Steve Clarke,FW,Lawrence Shankland,"Shankland, Lawrence",18,4,Heart of Midlothian,SCO,False
+Group C,Scotland,Steve Clarke,FW,George Hirst,"Hirst, George",8,1,Ipswich Town,ENG,False
+Group C,Scotland,Steve Clarke,FW,Ross Stewart,"Stewart, Ross",2,0,Southampton,ENG,False
+Group D,Paraguay,,GK,Gatito Fernández,"Fernandez, Gatito",30,0,Cerro Porteño,PAR,False
+Group D,Paraguay,,GK,Carlos Coronel,"Coronel, Carlos",9,0,São Paulo,BRA,False
+Group D,Paraguay,,GK,Orlando Gill,"Gill, Orlando",5,0,San Lorenzo,ARG,False
+Group D,Paraguay,,GK,Santiago Rojas,"Rojas, Santiago",2,0,Nacional,PAR,False
+Group D,Paraguay,,GK,Juan Espínola,"Espinola, Juan",1,0,Barracas Central,ARG,False
+Group D,Paraguay,,GK,Gastón Olveira,"Olveira, Gaston",1,0,Olimpia,PAR,False
+Group D,Paraguay,,DF,Gustavo Gómez,"Gomez, Gustavo",88,4,Palmeiras,BRA,True
+Group D,Paraguay,,DF,Júnior Alonso,"Alonso, Junior",70,3,Atlético Mineiro,BRA,False
+Group D,Paraguay,,DF,Fabián Balbuena,"Balbuena, Fabian",47,2,Grêmio,BRA,False
+Group D,Paraguay,,DF,Omar Alderete,"Alderete, Omar",35,3,Sunderland,ENG,False
+Group D,Paraguay,,DF,Juan José Cáceres,"Caceres, Juan Jose",16,0,Dynamo Moscow,RUS,False
+Group D,Paraguay,,DF,Blas Riveros,"Riveros, Blas",15,0,Cerro Porteño,PAR,False
+Group D,Paraguay,,DF,Gustavo Velázquez,"Velazquez, Gustavo",12,1,Cerro Porteño,PAR,False
+Group D,Paraguay,,DF,Alan Benítez,"Benitez, Alan",8,0,Libertad,PAR,False
+Group D,Paraguay,,DF,Agustín Sández,"Sandez, Agustin",5,0,Rosario Central,ARG,False
+Group D,Paraguay,,DF,Mateo Gamarra,"Gamarra, Mateo",3,0,Cruzeiro,BRA,False
+Group D,Paraguay,,DF,Saúl Salcedo,"Salcedo, Saul",2,0,Newell's Old Boys,ARG,False
+Group D,Paraguay,,DF,José Canale,"Canale, Jose",1,0,Lanús,ARG,False
+Group D,Paraguay,,DF,Diego León,"Leon, Diego",1,0,Manchester United,ENG,False
+Group D,Paraguay,,DF,Alexandro Maidana,"Maidana, Alexandro",1,0,Talleres,ARG,False
+Group D,Paraguay,,DF,Alcides Benítez,"Benitez, Alcides",0,0,Belgrano,ARG,False
+Group D,Paraguay,,DF,Ronaldo Dejesús,"Dejesus, Ronaldo",0,0,Lanús,ARG,False
+Group D,Paraguay,,DF,Alan Núñez,"Nunez, Alan",0,0,Nacional,PAR,False
+Group D,Paraguay,,MF,Miguel Almirón,"Almiron, Miguel",75,9,Atlanta United FC,USA,False
+Group D,Paraguay,,MF,Mathías Villasanti,"Villasanti, Mathias",51,0,Grêmio,BRA,False
+Group D,Paraguay,,MF,Kaku,Kaku,32,5,Al Ain,UAE,False
+Group D,Paraguay,,MF,Andrés Cubas,"Cubas, Andres",32,0,Vancouver Whitecaps FC,CAN,False
+Group D,Paraguay,,MF,Ramón Sosa,"Sosa, Ramon",28,1,Palmeiras,BRA,False
+Group D,Paraguay,,MF,Diego Gómez,"Gomez, Diego",23,3,Brighton & Hove Albion,ENG,False
+Group D,Paraguay,,MF,Damián Bobadilla,"Bobadilla, Damian",19,1,São Paulo,BRA,False
+Group D,Paraguay,,MF,Braian Ojeda,"Ojeda, Braian",16,0,Orlando City SC,USA,False
+Group D,Paraguay,,MF,Matías Galarza,"Galarza, Matias",14,2,Atlanta United FC,USA,False
+Group D,Paraguay,,MF,Robert Piris Da Motta,"Piris Da Motta, Robert",9,0,Cerro Porteño,PAR,False
+Group D,Paraguay,,MF,Álvaro Campuzano,"Campuzano, Alvaro",4,0,Libertad,PAR,False
+Group D,Paraguay,,MF,Diego González,"Gonzalez, Diego",4,0,Atlas,MEX,False
+Group D,Paraguay,,MF,Hugo Cuenca,"Cuenca, Hugo",3,0,Burgos,ESP,False
+Group D,Paraguay,,MF,Maurício,Mauricio,2,0,Palmeiras,BRA,False
+Group D,Paraguay,,MF,Lucas Romero,"Romero, Lucas",2,0,Universidad de Chile,CHI,False
+Group D,Paraguay,,MF,Enso González,"Gonzalez, Enso",0,0,Wolverhampton Wanderers,ENG,False
+Group D,Paraguay,,MF,Rubén Lezcano,"Lezcano, Ruben",0,0,Olimpia,PAR,False
+Group D,Paraguay,,FW,Óscar Romero,"Romero, Oscar",55,4,Huracán,ARG,False
+Group D,Paraguay,,FW,Ángel Romero,"Romero, Angel",51,8,Boca Juniors,ARG,False
+Group D,Paraguay,,FW,Antonio Sanabria,"Sanabria, Antonio",47,7,Cremonese,ITA,False
+Group D,Paraguay,,FW,Julio Enciso,"Enciso, Julio",31,4,Strasbourg,FRA,False
+Group D,Paraguay,,FW,Gabriel Ávalos,"Avalos, Gabriel",22,2,Independiente,ARG,False
+Group D,Paraguay,,FW,Carlos González,"Gonzalez, Carlos",15,0,Independiente del Valle,ECU,False
+Group D,Paraguay,,FW,Álex Arce,"Arce, Alex",14,1,Independiente Rivadavia,ARG,False
+Group D,Paraguay,,FW,Adam Bareiro,"Bareiro, Adam",8,0,Boca Juniors,ARG,False
+Group D,Paraguay,,FW,Lorenzo Melgarejo,"Melgarejo, Lorenzo",5,0,Libertad,PAR,False
+Group D,Paraguay,,FW,Isidro Pitta,"Pitta, Isidro",5,0,Red Bull Bragantino,BRA,False
+Group D,Paraguay,,FW,Ronaldo Martínez,"Martinez, Ronaldo",4,0,Talleres,ARG,False
+Group D,Paraguay,,FW,Gustavo Caballero,"Caballero, Gustavo",2,1,Portsmouth,ENG,False
+Group D,Paraguay,,FW,Robert Morales,"Morales, Robert",2,1,UNAM,MEX,False
+Group D,Paraguay,,FW,Adrián Alcaraz,"Alcaraz, Adrian",0,0,Olimpia,PAR,False
+Group D,Paraguay,,FW,Rodney Redes,"Redes, Rodney",0,0,LDU Quito,ECU,False
+Group D,Turkey,,GK,Uğurcan Çakır,"Cakir, Ugurcan",38,0,Galatasaray,TUR,False
+Group D,Turkey,,GK,Mert Günok,"Gunok, Mert",37,0,Fenerbahçe,TUR,False
+Group D,Turkey,,GK,Altay Bayındır,"Bayindir, Altay",11,0,Manchester United,ENG,False
+Group D,Turkey,,GK,Ersin Destanoğlu,"Destanoglu, Ersin",0,0,Beşiktaş,TUR,False
+Group D,Turkey,,GK,Muhammed Şengezer,"Sengezer, Muhammed",0,0,İstanbul Başakşehir,TUR,False
+Group D,Turkey,,DF,Merih Demiral,"Demiral, Merih",61,6,Al-Ahli,KSA,False
+Group D,Turkey,,DF,Zeki Çelik,"Celik, Zeki",59,3,Roma,ITA,False
+Group D,Turkey,,DF,Çağlar Söyüncü,"Soyuncu, Caglar",59,2,Fenerbahçe,TUR,False
+Group D,Turkey,,DF,Mert Müldür,"Muldur, Mert",43,3,Fenerbahçe,TUR,False
+Group D,Turkey,,DF,Ferdi Kadıoğlu,"Kadioglu, Ferdi",30,2,Brighton & Hove Albion,ENG,False
+Group D,Turkey,,DF,Ozan Kabak,"Kabak, Ozan",28,2,TSG Hoffenheim,GER,False
+Group D,Turkey,,DF,Abdülkerim Bardakcı,"Bardakci, Abdulkerim",26,2,Galatasaray,TUR,False
+Group D,Turkey,,DF,Eren Elmalı,"Elmali, Eren",21,0,Galatasaray,TUR,False
+Group D,Turkey,,DF,Samet Akaydin,"Akaydin, Samet",18,1,Çaykur Rizespor,TUR,False
+Group D,Turkey,,DF,Yusuf Akçiçek,"Akcicek, Yusuf",3,0,Al-Hilal,KSA,False
+Group D,Turkey,,DF,Mustafa Eskihellaç,"Eskihellac, Mustafa",3,0,Trabzonspor,TUR,False
+Group D,Turkey,,DF,Ahmetcan Kaplan,"Kaplan, Ahmetcan",0,0,NEC,NED,False
+Group D,Turkey,,MF,Hakan Çalhanoğlu,"Calhanoglu, Hakan",104,22,Inter Milan,ITA,True
+Group D,Turkey,,MF,Kaan Ayhan,"Ayhan, Kaan",72,5,Galatasaray,TUR,False
+Group D,Turkey,,MF,Orkun Kökçü,"Kokcu, Orkun",48,3,Beşiktaş,TUR,False
+Group D,Turkey,,MF,İsmail Yüksek,"Yuksek, Ismail",31,1,Fenerbahçe,TUR,False
+Group D,Turkey,,MF,Salih Özcan,"Ozcan, Salih",28,1,Borussia Dortmund,GER,False
+Group D,Turkey,,MF,Atakan Karazor,"Karazor, Atakan",2,0,VfB Stuttgart,GER,False
+Group D,Turkey,,MF,Demir Ege Tıknaz,"Tiknaz, Demir Ege",1,0,Braga,POR,False
+Group D,Turkey,,FW,Kerem Aktürkoğlu,"Akturkoglu, Kerem",51,15,Fenerbahçe,TUR,False
+Group D,Turkey,,FW,İrfan Can Kahveci,"Kahveci, Irfan Can",45,6,Kasımpaşa,TUR,False
+Group D,Turkey,,FW,Barış Alper Yılmaz,"Yilmaz, Baris Alper",33,2,Galatasaray,TUR,False
+Group D,Turkey,,FW,Arda Güler,"Guler, Arda",28,6,Real Madrid,ESP,False
+Group D,Turkey,,FW,Kenan Yıldız,"Yildiz, Kenan",28,5,Juventus,ITA,False
+Group D,Turkey,,FW,Yunus Akgün,"Akgun, Yunus",17,3,Galatasaray,TUR,False
+Group D,Turkey,,FW,Oğuz Aydın,"Aydin, Oguz",9,0,Fenerbahçe,TUR,False
+Group D,Turkey,,FW,Deniz Gül,"Gul, Deniz",6,1,Porto,POR,False
+Group D,Turkey,,FW,Yusuf Sarı,"Sari, Yusuf",6,1,İstanbul Başakşehir,TUR,False
+Group D,Turkey,,FW,Can Uzun,"Uzun, Can",4,0,Eintracht Frankfurt,GER,False
+Group D,Turkey,,FW,Aral Şimşir,"Simsir, Aral",0,0,Midtjylland,DEN,False
+Group D,United States,,GK,Matt Turner,"Turner, Matt",53,0,New England Revolution,USA,False
+Group D,United States,,DF,Sergiño Dest,"Dest, Sergino",37,2,PSV Eindhoven,NED,False
+Group D,United States,,DF,Chris Richards,"Richards, Chris",36,3,Crystal Palace,ENG,False
+Group D,United States,,MF,Tyler Adams,"Adams, Tyler",52,2,Bournemouth,ENG,False
+Group D,United States,,DF,Antonee Robinson,"Robinson, Antonee",52,4,Fulham,ENG,False
+Group D,United States,,DF,Auston Trusty,"Trusty, Auston",6,0,Celtic,SCO,False
+Group D,United States,,MF,Giovanni Reyna,"Reyna, Giovanni",36,9,Borussia Mönchengladbach,GER,False
+Group D,United States,,MF,Weston McKennie,"Mckennie, Weston",64,12,Juventus,ITA,False
+Group D,United States,,FW,Ricardo Pepi,"Pepi, Ricardo",35,13,PSV Eindhoven,NED,False
+Group D,United States,,FW,Christian Pulisic,"Pulisic, Christian",84,32,Milan,ITA,True
+Group D,United States,,FW,Brenden Aaronson,"Aaronson, Brenden",57,9,Leeds United,ENG,False
+Group D,United States,,DF,Miles Robinson,"Robinson, Miles",38,3,FC Cincinnati,USA,False
+Group D,United States,,DF,Tim Ream,"Ream, Tim",80,1,Charlotte FC,USA,False
+Group D,United States,,MF,Sebastian Berhalter,"Berhalter, Sebastian",11,1,Vancouver Whitecaps FC,CAN,False
+Group D,United States,,MF,Cristian Roldan,"Roldan, Cristian",45,0,Seattle Sounders FC,USA,False
+Group D,United States,,DF,Alex Freeman,"Freeman, Alex",15,2,Villarreal,ESP,False
+Group D,United States,,MF,Malik Tillman,"Tillman, Malik",28,3,Bayer Leverkusen,GER,False
+Group D,United States,,DF,Maximilian Arfsten,"Arfsten, Maximilian",18,1,Columbus Crew,USA,False
+Group D,United States,,FW,Haji Wright,"Wright, Haji",20,7,Coventry City,ENG,False
+Group D,United States,,FW,Folarin Balogun,"Balogun, Folarin",25,8,Monaco,FRA,False
+Group D,United States,,FW,Timothy Weah,"Weah, Timothy",49,7,Marseille,FRA,False
+Group D,United States,,DF,Mark McKenzie,"Mckenzie, Mark",27,0,Toulouse,FRA,False
+Group D,United States,,DF,Joe Scally,"Scally, Joe",24,0,Borussia Mönchengladbach,GER,False
+Group D,United States,,GK,Matt Freese,"Freese, Matt",14,0,New York City FC,USA,False
+Group D,United States,,GK,Chris Brady,"Brady, Chris",0,0,Chicago Fire FC,USA,False
+Group D,United States,,FW,Alejandro Zendejas,"Zendejas, Alejandro",13,2,América,MEX,False
+Group E,Curaçao,,GK,Eloy Room,"Room, Eloy",70,0,Miami FC,USA,False
+Group E,Curaçao,,DF,Shurandy Sambo,"Sambo, Shurandy",7,0,Sparta Rotterdam,NED,False
+Group E,Curaçao,,DF,Juriën Gaari,"Gaari, Jurien",58,1,Abha,KSA,False
+Group E,Curaçao,,DF,Roshon van Eijma,"Eijma, Roshon van",27,1,RKC Waalwijk,NED,False
+Group E,Curaçao,,DF,Sherel Floranus,"Floranus, Sherel",26,0,PEC Zwolle,NED,False
+Group E,Curaçao,,MF,Godfried Roemeratoe,"Roemeratoe, Godfried",26,1,RKC Waalwijk,NED,False
+Group E,Curaçao,,MF,Juninho Bacuna,"Bacuna, Juninho",47,14,Volendam,NED,False
+Group E,Curaçao,,MF,Livano Comenencia,"Comenencia, Livano",18,1,Zürich,SUI,False
+Group E,Curaçao,,FW,Jürgen Locadia,"Locadia, Jurgen",12,1,Miami FC,USA,False
+Group E,Curaçao,,MF,Leandro Bacuna,"Bacuna, Leandro",70,16,Iğdır,TUR,True
+Group E,Curaçao,,FW,Jeremy Antonisse,"Antonisse, Jeremy",25,3,Kifisia,GRE,False
+Group E,Curaçao,,FW,Sontje Hansen,"Hansen, Sontje",5,1,Middlesbrough,ENG,False
+Group E,Curaçao,,MF,Tyrese Noslin,"Noslin, Tyrese",5,1,Telstar,NED,False
+Group E,Curaçao,,FW,Kenji Gorré,"Gorre, Kenji",37,6,Maccabi Haifa,ISR,False
+Group E,Curaçao,,MF,Ar'jany Martha,"Martha, Arjany",8,2,Rotherham United,ENG,False
+Group E,Curaçao,,FW,Jearl Margaritha,"Margaritha, Jearl",21,5,Beveren,BEL,False
+Group E,Curaçao,,FW,Brandley Kuwas,"Kuwas, Brandley",34,2,Volendam,NED,False
+Group E,Curaçao,,DF,Armando Obispo,"Obispo, Armando",4,0,PSV Eindhoven,NED,False
+Group E,Curaçao,,FW,Gervane Kastaneer,"Kastaneer, Gervane",27,9,Terengganu,MAS,False
+Group E,Curaçao,,DF,Joshua Brenet,"Brenet, Joshua",17,1,Kayserispor,TUR,False
+Group E,Curaçao,,FW,Tahith Chong,"Chong, Tahith",4,2,Sheffield United,ENG,False
+Group E,Curaçao,,MF,Kevin Felida,"Felida, Kevin",19,1,Den Bosch,NED,False
+Group E,Curaçao,,DF,Riechedly Bazoer,"Bazoer, Riechedly",3,0,Konyaspor,TUR,False
+Group E,Curaçao,,DF,Deveron Fonville,"Fonville, Deveron",0,0,NEC,NED,False
+Group E,Curaçao,,GK,Tyrick Bodak,"Bodak, Tyrick",4,0,Telstar,NED,False
+Group E,Curaçao,,GK,Trevor Doornbusch,"Doornbusch, Trevor",7,0,VVV-Venlo,NED,False
+Group E,Germany,Julian Nagelsmann,GK,Manuel Neuer,"Neuer, Manuel",124,0,Bayern Munich,GER,False
+Group E,Germany,Julian Nagelsmann,DF,Antonio Rüdiger,"Rudiger, Antonio",82,3,Real Madrid,ESP,False
+Group E,Germany,Julian Nagelsmann,DF,Waldemar Anton,"Anton, Waldemar",12,0,Borussia Dortmund,GER,False
+Group E,Germany,Julian Nagelsmann,DF,Jonathan Tah,"Tah, Jonathan",45,1,Bayern Munich,GER,False
+Group E,Germany,Julian Nagelsmann,MF,Aleksandar Pavlović,"Pavlovic, Aleksandar",9,1,Bayern Munich,GER,False
+Group E,Germany,Julian Nagelsmann,MF,Joshua Kimmich,"Kimmich, Joshua",108,10,Bayern Munich,GER,True
+Group E,Germany,Julian Nagelsmann,FW,Kai Havertz,"Havertz, Kai",57,21,Arsenal,ENG,False
+Group E,Germany,Julian Nagelsmann,MF,Leon Goretzka,"Goretzka, Leon",69,15,Bayern Munich,GER,False
+Group E,Germany,Julian Nagelsmann,MF,Jamie Leweling,"Leweling, Jamie",4,1,VfB Stuttgart,GER,False
+Group E,Germany,Julian Nagelsmann,MF,Jamal Musiala,"Musiala, Jamal",40,8,Bayern Munich,GER,False
+Group E,Germany,Julian Nagelsmann,FW,Nick Woltemade,"Woltemade, Nick",10,4,Newcastle United,ENG,False
+Group E,Germany,Julian Nagelsmann,GK,Oliver Baumann,"Baumann, Oliver",11,0,TSG Hoffenheim,GER,False
+Group E,Germany,Julian Nagelsmann,DF,Pascal Groß,"Gross, Pascal",18,1,Brighton & Hove Albion,ENG,False
+Group E,Germany,Julian Nagelsmann,FW,Maximilian Beier,"Beier, Maximilian",7,0,Borussia Dortmund,GER,False
+Group E,Germany,Julian Nagelsmann,DF,Nico Schlotterbeck,"Schlotterbeck, Nico",25,0,Borussia Dortmund,GER,False
+Group E,Germany,Julian Nagelsmann,MF,Angelo Stiller,"Stiller, Angelo",7,0,VfB Stuttgart,GER,False
+Group E,Germany,Julian Nagelsmann,MF,Florian Wirtz,"Wirtz, Florian",39,10,Liverpool,ENG,False
+Group E,Germany,Julian Nagelsmann,DF,Nathaniel Brown,"Brown, Nathaniel",3,0,Eintracht Frankfurt,GER,False
+Group E,Germany,Julian Nagelsmann,MF,Leroy Sané,"Sane, Leroy",74,16,Galatasaray,TUR,False
+Group E,Germany,Julian Nagelsmann,MF,Nadiem Amiri,"Amiri, Nadiem",9,1,Mainz 05,GER,False
+Group E,Germany,Julian Nagelsmann,GK,Alexander Nübel,"Nubel, Alexander",3,0,VfB Stuttgart,GER,False
+Group E,Germany,Julian Nagelsmann,DF,David Raum,"Raum, David",36,1,RB Leipzig,GER,False
+Group E,Germany,Julian Nagelsmann,MF,Felix Nmecha,"Nmecha, Felix",6,1,Borussia Dortmund,GER,False
+Group E,Germany,Julian Nagelsmann,DF,Malick Thiaw,"Thiaw, Malick",5,0,Newcastle United,ENG,False
+Group E,Germany,Julian Nagelsmann,MF,Lennart Karl,"Karl, Lennart",2,0,Bayern Munich,GER,False
+Group E,Germany,Julian Nagelsmann,FW,Deniz Undav,"Undav, Deniz",7,4,VfB Stuttgart,GER,False
+Group E,Ivory Coast,Emerse Faé,GK,Yahia Fofana,"Fofana, Yahia",34,0,Çaykur Rizespor,TUR,False
+Group E,Ivory Coast,Emerse Faé,GK,Alban Lafont,"Lafont, Alban",4,0,Panathinaikos,GRE,False
+Group E,Ivory Coast,Emerse Faé,GK,Mohamed Koné,"Kone, Mohamed",0,0,Charleroi,BEL,False
+Group E,Ivory Coast,Emerse Faé,DF,Ghislain Konan,"Konan, Ghislain",53,0,Gil Vicente,POR,False
+Group E,Ivory Coast,Emerse Faé,DF,Odilon Kossounou,"Kossounou, Odilon",35,0,Atalanta,ITA,False
+Group E,Ivory Coast,Emerse Faé,DF,Wilfried Singo,"Singo, Wilfried",33,1,Galatasaray,TUR,False
+Group E,Ivory Coast,Emerse Faé,DF,Evan Ndicka,"Ndicka, Evan",28,0,Roma,ITA,False
+Group E,Ivory Coast,Emerse Faé,DF,Emmanuel Agbadou,"Agbadou, Emmanuel",19,2,Beşiktaş,TUR,False
+Group E,Ivory Coast,Emerse Faé,DF,Guéla Doué,"Doue, Guela",19,2,Strasbourg,FRA,False
+Group E,Ivory Coast,Emerse Faé,DF,Ousmane Diomande,"Diomande, Ousmane",14,1,Sporting CP,POR,False
+Group E,Ivory Coast,Emerse Faé,DF,Christopher Opéri,"Opéri, Christopher",7,0,İstanbul Başakşehir,TUR,False
+Group E,Ivory Coast,Emerse Faé,MF,Franck Kessié,"Kessie, Franck",102,15,Al-Ahli,KSA,True
+Group E,Ivory Coast,Emerse Faé,MF,Jean Michaël Seri,"Seri, Jean Michael",65,4,Maribor,SVN,False
+Group E,Ivory Coast,Emerse Faé,MF,Ibrahim Sangaré,"Sangare, Ibrahim",57,12,Nottingham Forest,ENG,False
+Group E,Ivory Coast,Emerse Faé,MF,Seko Fofana,"Fofana, Seko",31,7,Porto,POR,False
+Group E,Ivory Coast,Emerse Faé,MF,Christ Inao Oulaï,"Inao Oulai, Christ",8,0,Trabzonspor,TUR,False
+Group E,Ivory Coast,Emerse Faé,MF,Parfait Guiagon,"Guiagon, Parfait",5,0,Charleroi,BEL,False
+Group E,Ivory Coast,Emerse Faé,FW,Nicolas Pépé,"Pepe, Nicolas",54,12,Villarreal,ESP,False
+Group E,Ivory Coast,Emerse Faé,FW,Oumar Diakité,"Diakite, Oumar",28,6,Cercle Brugge,BEL,False
+Group E,Ivory Coast,Emerse Faé,FW,Simon Adingra,"Adingra, Simon",28,5,Monaco,FRA,False
+Group E,Ivory Coast,Emerse Faé,FW,Evann Guessand,"Guessand, Evann",21,4,Crystal Palace,ENG,False
+Group E,Ivory Coast,Emerse Faé,FW,Amad Diallo,"Diallo, Amad",18,5,Manchester United,ENG,False
+Group E,Ivory Coast,Emerse Faé,FW,Yan Diomande,"Diomande, Yan",9,3,RB Leipzig,GER,False
+Group E,Ivory Coast,Emerse Faé,FW,Bazoumana Touré,"Toure, Bazoumana",5,2,TSG Hoffenheim,GER,False
+Group E,Ivory Coast,Emerse Faé,FW,Elye Wahi,"Wahi, Elye",1,0,Nice,FRA,False
+Group E,Ivory Coast,Emerse Faé,FW,Ange-Yoan Bonny,"Bonny, Ange-Yoan",0,0,Inter Milan,ITA,False
+Group F,Japan,Hajime Moriyasu,GK,Zion Suzuki,"Suzuki, Zion",23,0,Parma,ITA,False
+Group F,Japan,Hajime Moriyasu,DF,Yukinari Sugawara,"Sugawara, Yukinari",20,2,Werder Bremen,GER,False
+Group F,Japan,Hajime Moriyasu,DF,Shōgo Taniguchi,"Taniguchi, Shogo",37,1,Sint-Truiden,BEL,False
+Group F,Japan,Hajime Moriyasu,DF,Kō Itakura,"Itakura, Ko",39,2,Ajax,NED,False
+Group F,Japan,Hajime Moriyasu,DF,Yūto Nagatomo,"Nagatomo, Yuto",144,4,FC Tokyo,JPN,False
+Group F,Japan,Hajime Moriyasu,MF,Wataru Endo,"Endo, Wataru",72,4,Liverpool,ENG,True
+Group F,Japan,Hajime Moriyasu,MF,Ao Tanaka,"Tanaka, Ao",37,8,Leeds United,ENG,False
+Group F,Japan,Hajime Moriyasu,MF,Takefusa Kubo,"Kubo, Takefusa",48,7,Real Sociedad,ESP,False
+Group F,Japan,Hajime Moriyasu,FW,Keisuke Gotō,"Goto, Keisuke",3,0,Sint-Truiden,BEL,False
+Group F,Japan,Hajime Moriyasu,MF,Ritsu Dōan,"Doan, Ritsu",64,11,Eintracht Frankfurt,GER,False
+Group F,Japan,Hajime Moriyasu,FW,Daizen Maeda,"Maeda, Daizen",27,4,Celtic,SCO,False
+Group F,Japan,Hajime Moriyasu,GK,Keisuke Ōsako,"Osako, Keisuke",11,0,Sanfrecce Hiroshima,JPN,False
+Group F,Japan,Hajime Moriyasu,MF,Keito Nakamura,"Nakamura, Keito",24,10,Reims,FRA,False
+Group F,Japan,Hajime Moriyasu,MF,Junya Itō,"Ito, Junya",68,15,Genk,BEL,False
+Group F,Japan,Hajime Moriyasu,MF,Daichi Kamada,"Kamada, Daichi",49,12,Crystal Palace,ENG,False
+Group F,Japan,Hajime Moriyasu,DF,Tsuyoshi Watanabe,"Watanabe, Tsuyoshi",10,0,Feyenoord,NED,False
+Group F,Japan,Hajime Moriyasu,FW,Yuito Suzuki,"Suzuki, Yuito",6,0,SC Freiburg,GER,False
+Group F,Japan,Hajime Moriyasu,FW,Ayase Ueda,"Ueda, Ayase",38,16,Feyenoord,NED,False
+Group F,Japan,Hajime Moriyasu,FW,Kōki Ogawa,"Ogawa, Koki",14,10,NEC,NED,False
+Group F,Japan,Hajime Moriyasu,DF,Ayumu Seko,"Seko, Ayumu",13,0,Le Havre,FRA,False
+Group F,Japan,Hajime Moriyasu,DF,Hiroki Itō,"Ito, Hiroki",23,1,Bayern Munich,GER,False
+Group F,Japan,Hajime Moriyasu,DF,Takehiro Tomiyasu,"Tomiyasu, Takehiro",42,1,Ajax,NED,False
+Group F,Japan,Hajime Moriyasu,GK,Tomoki Hayakawa,"Hayakawa, Tomoki",3,0,Kashima Antlers,JPN,False
+Group F,Japan,Hajime Moriyasu,MF,Kaishū Sano,"Sano, Kaishu",12,0,Mainz 05,GER,False
+Group F,Japan,Hajime Moriyasu,DF,Junnosuke Suzuki,"Suzuki, Junnosuke",6,0,Copenhagen,DEN,False
+Group F,Japan,Hajime Moriyasu,FW,Kento Shiogai,"Shiogai, Kento",1,0,VfL Wolfsburg,GER,False
+Group F,Netherlands,Ronald Koeman,GK,Bart Verbruggen,"Verbruggen, Bart",27,0,Brighton & Hove Albion,ENG,False
+Group F,Netherlands,Ronald Koeman,GK,Mark Flekken,"Flekken, Mark",11,0,Bayer Leverkusen,GER,False
+Group F,Netherlands,Ronald Koeman,GK,Robin Roefs,"Roefs, Robin",0,0,Sunderland,ENG,False
+Group F,Netherlands,Ronald Koeman,DF,Virgil van Dijk,"Dijk, Virgil van",90,12,Liverpool,ENG,True
+Group F,Netherlands,Ronald Koeman,DF,Denzel Dumfries,"Dumfries, Denzel",71,11,Inter Milan,ITA,False
+Group F,Netherlands,Ronald Koeman,DF,Nathan Aké,"Ake, Nathan",58,5,Manchester City,ENG,False
+Group F,Netherlands,Ronald Koeman,DF,Jurriën Timber,"Timber, Jurrien",23,0,Arsenal,ENG,False
+Group F,Netherlands,Ronald Koeman,DF,Micky van de Ven,"Ven, Micky van de",19,1,Tottenham Hotspur,ENG,False
+Group F,Netherlands,Ronald Koeman,DF,Mats Wieffer,"Wieffer, Mats",14,1,Brighton & Hove Albion,ENG,False
+Group F,Netherlands,Ronald Koeman,DF,Jan Paul van Hecke,"Hecke, Jan Paul van",10,0,Brighton & Hove Albion,ENG,False
+Group F,Netherlands,Ronald Koeman,DF,Jorrel Hato,"Hato, Jorrel",7,0,Chelsea,ENG,False
+Group F,Netherlands,Ronald Koeman,MF,Frenkie de Jong,"Jong, Frenkie de",64,2,Barcelona,ESP,False
+Group F,Netherlands,Ronald Koeman,MF,Marten de Roon,"Roon, Marten de",42,1,Atalanta,ITA,False
+Group F,Netherlands,Ronald Koeman,MF,Tijjani Reijnders,"Reijnders, Tijjani",30,7,Manchester City,ENG,False
+Group F,Netherlands,Ronald Koeman,MF,Teun Koopmeiners,"Koopmeiners, Teun",27,3,Juventus,ITA,False
+Group F,Netherlands,Ronald Koeman,MF,Ryan Gravenberch,"Gravenberch, Ryan",25,1,Liverpool,ENG,False
+Group F,Netherlands,Ronald Koeman,MF,Justin Kluivert,"Kluivert, Justin",11,0,Bournemouth,ENG,False
+Group F,Netherlands,Ronald Koeman,MF,Quinten Timber,"Timber, Quinten",10,1,Marseille,FRA,False
+Group F,Netherlands,Ronald Koeman,MF,Guus Til,"Til, Guus",6,1,PSV Eindhoven,NED,False
+Group F,Netherlands,Ronald Koeman,FW,Memphis Depay,"Depay, Memphis",108,55,Corinthians,BRA,False
+Group F,Netherlands,Ronald Koeman,FW,Wout Weghorst,"Weghorst, Wout",51,14,Ajax,NED,False
+Group F,Netherlands,Ronald Koeman,FW,Donyell Malen,"Malen, Donyell",51,13,Roma,ITA,False
+Group F,Netherlands,Ronald Koeman,FW,Cody Gakpo,"Gakpo, Cody",48,19,Liverpool,ENG,False
+Group F,Netherlands,Ronald Koeman,FW,Noa Lang,"Lang, Noa",15,3,Galatasaray,TUR,False
+Group F,Netherlands,Ronald Koeman,FW,Brian Brobbey,"Brobbey, Brian",10,1,Sunderland,ENG,False
+Group F,Netherlands,Ronald Koeman,FW,Crysencio Summerville,"Summerville, Crysencio",0,0,West Ham United,ENG,False
+Group F,Sweden,,GK,Jacob Widell Zetterström,"Widell Zetterstrom, Jacob",2,0,Derby County,ENG,False
+Group F,Sweden,,DF,Gustaf Lagerbielke,"Lagerbielke, Gustaf",9,2,Braga,POR,False
+Group F,Sweden,,DF,Victor Lindelöf,"Lindelof, Victor",75,3,Aston Villa,ENG,True
+Group F,Sweden,,DF,Isak Hien,"Hien, Isak",27,0,Atalanta,ITA,False
+Group F,Sweden,,DF,Gabriel Gudmundsson,"Gudmundsson, Gabriel",23,0,Leeds United,ENG,False
+Group F,Sweden,,DF,Emil Holm,"Holm, Emil",16,2,Juventus,ITA,False
+Group F,Sweden,,MF,Lucas Bergvall,"Bergvall, Lucas",8,0,Tottenham Hotspur,ENG,False
+Group F,Sweden,,DF,Daniel Svensson,"Svensson, Daniel",11,0,Borussia Dortmund,GER,False
+Group F,Sweden,,FW,Alexander Isak,"Isak, Alexander",56,16,Liverpool,ENG,False
+Group F,Sweden,,FW,Benjamin Nygren,"Nygren, Benjamin",9,3,Celtic,SCO,False
+Group F,Sweden,,FW,Anthony Elanga,"Elanga, Anthony",28,6,Newcastle United,ENG,False
+Group F,Sweden,,GK,Viktor Johansson,"Johansson, Viktor",12,0,Stoke City,ENG,False
+Group F,Sweden,,MF,Ken Sema,"Sema, Ken",32,5,Pafos,CYP,False
+Group F,Sweden,,DF,Hjalmar Ekdal,"Ekdal, Hjalmar",11,0,Burnley,ENG,False
+Group F,Sweden,,DF,Carl Starfelt,"Starfelt, Carl",17,0,Celta Vigo,ESP,False
+Group F,Sweden,,MF,Jesper Karlström,"Karlstrom, Jesper",23,0,Udinese,ITA,False
+Group F,Sweden,,FW,Viktor Gyökeres,"Gyokeres, Viktor",32,19,Arsenal,ENG,False
+Group F,Sweden,,MF,Yasin Ayari,"Ayari, Yasin",19,3,Brighton & Hove Albion,ENG,False
+Group F,Sweden,,MF,Mattias Svanberg,"Svanberg, Mattias",39,2,VfL Wolfsburg,GER,False
+Group F,Sweden,,DF,Eric Smith,"Smith, Eric",0,0,FC St. Pauli,GER,False
+Group F,Sweden,,FW,Alexander Bernhardsson,"Bernhardsson, Alexander",9,0,Holstein Kiel,GER,False
+Group F,Sweden,,MF,Besfort Zeneli,"Zeneli, Besfort",6,0,Union Saint-Gilloise,BEL,False
+Group F,Sweden,,GK,Kristoffer Nordfeldt,"Nordfeldt, Kristoffer",20,0,AIK,SWE,False
+Group F,Sweden,,DF,Elliot Stroud,"Stroud, Elliot",0,0,Mjällby AIF,SWE,False
+Group F,Sweden,,FW,Gustaf Nilsson,"Nilsson, Gustaf",8,3,Club Brugge,BEL,False
+Group F,Sweden,,FW,Taha Ali,"Ali, Taha",1,0,Malmö FF,SWE,False
+Group F,Tunisia,,GK,Aymen Dahmen,"Dahmen, Aymen",37,0,CS Sfaxien,TUN,False
+Group F,Tunisia,,GK,Sabri Ben Hessen,"Ben Hessen, Sabri",2,0,Étoile du Sahel,TUN,False
+Group F,Tunisia,,GK,Mouhib Chamakh,"Chamakh, Mouhib",1,0,Club Africain,TUN,False
+Group F,Tunisia,,DF,Montassar Talbi,"Talbi, Montassar",62,4,Lorient,FRA,False
+Group F,Tunisia,,DF,Dylan Bronn,"Bronn, Dylan",52,2,Servette,SUI,False
+Group F,Tunisia,,DF,Ali Abdi,"Abdi, Ali",45,7,Nice,FRA,False
+Group F,Tunisia,,DF,Yan Valery,"Valery, Yan",21,0,Young Boys,SUI,False
+Group F,Tunisia,,DF,Mohamed Amine Ben Hamida,"Ben Hamida, Mohamed Amine",12,0,Espérance de Tunis,TUN,False
+Group F,Tunisia,,DF,Moutaz Neffati,"Neffati, Moutaz",5,0,IFK Norrköping,SWE,False
+Group F,Tunisia,,DF,Omar Rekik,"Rekik, Omar",4,0,Maribor,SVN,False
+Group F,Tunisia,,DF,Adem Arous,"Arous, Adem",1,0,Kasımpaşa,TUR,False
+Group F,Tunisia,,DF,Raed Chikhaoui,"Chikhaoui, Raed",0,0,US Monastir,TUN,False
+Group F,Tunisia,,MF,Ellyes Skhiri,"Skhiri, Ellyes",81,4,Eintracht Frankfurt,GER,True
+Group F,Tunisia,,MF,Hannibal Mejbri,"Mejbri, Hannibal",44,1,Burnley,ENG,False
+Group F,Tunisia,,MF,Anis Ben Slimane,"Ben Slimane, Anis",39,4,Norwich City,ENG,False
+Group F,Tunisia,,MF,Mortadha Ben Ouanes,"Ben Ouanes, Mortadha",17,0,Kasımpaşa,TUR,False
+Group F,Tunisia,,MF,Ismaël Gharbi,"Gharbi, Ismael",15,2,FC Augsburg,GER,False
+Group F,Tunisia,,MF,Hadj Mahmoud,"Mahmoud, Hadj",7,0,Lugano,SUI,False
+Group F,Tunisia,,MF,Rani Khedira,"Khedira, Rani",2,0,Union Berlin,GER,False
+Group F,Tunisia,,FW,Elias Achouri,"Achouri, Elias",29,4,Copenhagen,DEN,False
+Group F,Tunisia,,FW,Firas Chaouat,"Chaouat, Firas",28,6,Club Africain,TUN,False
+Group F,Tunisia,,FW,Hazem Mastouri,"Mastouri, Hazem",18,4,Dynamo Makhachkala,RUS,False
+Group F,Tunisia,,FW,Elias Saad,"Saad, Elias",14,4,Hannover 96,GER,False
+Group F,Tunisia,,FW,Sebastian Tounekti,"Tounekti, Sebastian",10,1,Celtic,SCO,False
+Group F,Tunisia,,FW,Khalil Ayari,"Ayari, Khalil",2,0,Paris Saint-Germain,FRA,False
+Group F,Tunisia,,FW,Rayan Elloumi,"Elloumi, Rayan",2,0,Vancouver Whitecaps FC,CAN,False
+Group G,Belgium,,GK,Thibaut Courtois,"Courtois, Thibaut",107,0,Real Madrid,ESP,False
+Group G,Belgium,,GK,Senne Lammens,"Lammens, Senne",2,0,Manchester United,ENG,False
+Group G,Belgium,,GK,Mike Penders,"Penders, Mike",0,0,Strasbourg,FRA,False
+Group G,Belgium,,DF,Thomas Meunier,"Meunier, Thomas",78,10,Lille,FRA,False
+Group G,Belgium,,DF,Timothy Castagne,"Castagne, Timothy",62,2,Fulham,ENG,False
+Group G,Belgium,,DF,Arthur Theate,"Theate, Arthur",32,1,Eintracht Frankfurt,GER,False
+Group G,Belgium,,DF,Zeno Debast,"Debast, Zeno",26,1,Sporting CP,POR,False
+Group G,Belgium,,DF,Maxim De Cuyper,"De Cuyper, Maxim",17,4,Brighton & Hove Albion,ENG,False
+Group G,Belgium,,DF,Brandon Mechele,"Mechele, Brandon",7,1,Club Brugge,BEL,False
+Group G,Belgium,,DF,Koni De Winter,"De Winter, Koni",7,0,Milan,ITA,False
+Group G,Belgium,,DF,Joaquin Seys,"Seys, Joaquin",4,0,Club Brugge,BEL,False
+Group G,Belgium,,DF,Nathan Ngoy,"Ngoy, Nathan",2,0,Lille,FRA,False
+Group G,Belgium,,MF,Axel Witsel,"Witsel, Axel",136,12,Girona,ESP,False
+Group G,Belgium,,MF,Kevin De Bruyne,"De Bruyne, Kevin",117,36,Napoli,ITA,False
+Group G,Belgium,,MF,Youri Tielemans,"Tielemans, Youri",83,12,Aston Villa,ENG,True
+Group G,Belgium,,MF,Hans Vanaken,"Vanaken, Hans",32,7,Club Brugge,BEL,False
+Group G,Belgium,,MF,Amadou Onana,"Onana, Amadou",27,1,Aston Villa,ENG,False
+Group G,Belgium,,MF,Nicolas Raskin,"Raskin, Nicolas",11,1,Rangers,SCO,False
+Group G,Belgium,,FW,Romelu Lukaku,"Lukaku, Romelu",124,89,Napoli,ITA,False
+Group G,Belgium,,FW,Leandro Trossard,"Trossard, Leandro",50,11,Arsenal,ENG,False
+Group G,Belgium,,FW,Jérémy Doku,"Doku, Jeremy",41,7,Manchester City,ENG,False
+Group G,Belgium,,FW,Dodi Lukébakio,"Lukebakio, Dodi",29,5,Benfica,POR,False
+Group G,Belgium,,FW,Charles De Ketelaere,"De Ketelaere, Charles",28,5,Atalanta,ITA,False
+Group G,Belgium,,FW,Alexis Saelemaekers,"Saelemaekers, Alexis",23,2,Milan,ITA,False
+Group G,Belgium,,FW,Diego Moreira,"Moreira, Diego",2,0,Strasbourg,FRA,False
+Group G,Belgium,,FW,Matias Fernandez-Pardo,"Fernandez-Pardo, Matias",0,0,Lille,FRA,False
+Group G,Egypt,Hossam Hassan,GK,Mohamed El Shenawy,"Shenawy, Mohamed",76,0,Al Ahly,EGY,False
+Group G,Egypt,Hossam Hassan,GK,Mostafa Shobeir,"Shobeir, Mostafa",8,0,Al Ahly,EGY,False
+Group G,Egypt,Hossam Hassan,GK,Mohamed Alaa,"Alaa, Mohamed",0,0,El Gouna,EGY,False
+Group G,Egypt,Hossam Hassan,GK,El Mahdy Soliman,"Soliman, El Mahdy",0,0,Zamalek,EGY,False
+Group G,Egypt,Hossam Hassan,DF,Hamdy Fathy,"Fathy, Hamdy",62,3,Al-Wakrah,QAT,False
+Group G,Egypt,Hossam Hassan,DF,Ramy Rabia,"Rabia, Ramy",44,5,Al Ain,UAE,False
+Group G,Egypt,Hossam Hassan,DF,Mohamed Hany,"Hany, Mohamed",41,0,Al Ahly,EGY,False
+Group G,Egypt,Hossam Hassan,DF,Ahmed Fatouh,"Fatouh, Ahmed",38,1,Zamalek,EGY,False
+Group G,Egypt,Hossam Hassan,DF,Mohamed Abdelmonem,"Abdelmonem, Mohamed",35,3,Nice,FRA,False
+Group G,Egypt,Hossam Hassan,DF,Yasser Ibrahim,"Ibrahim, Yasser",16,1,Al Ahly,EGY,False
+Group G,Egypt,Hossam Hassan,DF,Hossam Abdelmaguid,"Abdelmaguid, Hossam",13,0,Zamalek,EGY,False
+Group G,Egypt,Hossam Hassan,DF,Karim Hafez,"Hafez, Karim",8,0,Pyramids,EGY,False
+Group G,Egypt,Hossam Hassan,DF,Tarek Alaa,"Alaa, Tarek",2,0,ZED,EGY,False
+Group G,Egypt,Hossam Hassan,MF,Marwan Attia,"Attia, Marwan",33,1,Al Ahly,EGY,False
+Group G,Egypt,Hossam Hassan,MF,Emam Ashour,"Ashour, Emam",28,0,Al Ahly,EGY,False
+Group G,Egypt,Hossam Hassan,MF,Mohanad Lasheen,"Lasheen, Mohanad",22,0,Pyramids,EGY,False
+Group G,Egypt,Hossam Hassan,MF,Mahmoud Saber,"Saber, Mahmoud",15,1,ZED,EGY,False
+Group G,Egypt,Hossam Hassan,MF,Nabil Emad,"Emad, Nabil",12,0,Al-Najma,KSA,False
+Group G,Egypt,Hossam Hassan,MF,Mostafa Ziko,"Ziko, Mostafa",1,1,Pyramids,EGY,False
+Group G,Egypt,Hossam Hassan,FW,Mohamed Salah,"Salah, Mohamed",116,67,Liverpool,ENG,True
+Group G,Egypt,Hossam Hassan,FW,Trézéguet,Trezeguet,95,23,Al Ahly,EGY,False
+Group G,Egypt,Hossam Hassan,FW,Zizo,Zizo,62,5,Al Ahly,EGY,False
+Group G,Egypt,Hossam Hassan,FW,Omar Marmoush,"Marmoush, Omar",48,11,Manchester City,ENG,False
+Group G,Egypt,Hossam Hassan,FW,Ibrahim Adel,"Adel, Ibrahim",23,3,Nordsjælland,DEN,False
+Group G,Egypt,Hossam Hassan,FW,Haissem Hassan,"Hassan, Haissem",3,0,Oviedo,ESP,False
+Group G,Egypt,Hossam Hassan,FW,Hamza Abdelkarim,"Abdelkarim, Hamza",1,0,Barcelona B,ESP,False
+Group G,Egypt,Hossam Hassan,FW,Aqtay Abdallah,"Abdallah, Aqtay",0,0,ENPPI,EGY,False
+Group G,Iran,Amir Ghalenoei,GK,Alireza Beiranvand,"Beiranvand, Alireza",84,0,Tractor,IRN,False
+Group G,Iran,Amir Ghalenoei,GK,Payam Niazmand,"Niazmand, Payam",15,0,Persepolis,IRN,False
+Group G,Iran,Amir Ghalenoei,GK,Hossein Hosseini,"Hosseini, Hossein",13,0,Sepahan,IRN,False
+Group G,Iran,Amir Ghalenoei,GK,Mohammad Khalife,"Khalife, Mohammad",0,0,Aluminium Arak,IRN,False
+Group G,Iran,Amir Ghalenoei,DF,Ehsan Hajsafi,"Hajsafi, Ehsan",144,7,Sepahan,IRN,False
+Group G,Iran,Amir Ghalenoei,DF,Milad Mohammadi,"Mohammadi, Milad",75,1,Persepolis,IRN,False
+Group G,Iran,Amir Ghalenoei,DF,Ramin Rezaeian,"Rezaeian, Ramin",72,6,Foolad,IRN,False
+Group G,Iran,Amir Ghalenoei,DF,Hossein Kanaanizadegan,"Kanaanizadegan, Hossein",63,6,Persepolis,IRN,False
+Group G,Iran,Amir Ghalenoei,DF,Shojae Khalilzadeh,"Khalilzadeh, Shojae",56,2,Tractor,IRN,False
+Group G,Iran,Amir Ghalenoei,DF,Saleh Hardani,"Hardani, Saleh",17,1,Esteghlal,IRN,False
+Group G,Iran,Amir Ghalenoei,DF,Ali Nemati,"Nemati, Ali",15,0,Foolad,IRN,False
+Group G,Iran,Amir Ghalenoei,DF,Aria Yousefi,"Yousefi, Aria",12,0,Sepahan,IRN,False
+Group G,Iran,Amir Ghalenoei,DF,Danial Eiri,"Eiri, Danial",0,0,Malavan,IRN,False
+Group G,Iran,Amir Ghalenoei,MF,Alireza Jahanbakhsh,"Jahanbakhsh, Alireza",98,17,Dender,BEL,True
+Group G,Iran,Amir Ghalenoei,MF,Saeid Ezatolahi,"Ezatolahi, Saeid",81,1,Shabab Al-Ahli,UAE,False
+Group G,Iran,Amir Ghalenoei,MF,Saman Ghoddos,"Ghoddos, Saman",67,3,Kalba,UAE,False
+Group G,Iran,Amir Ghalenoei,MF,Mehdi Torabi,"Torabi, Mehdi",51,7,Tractor,IRN,False
+Group G,Iran,Amir Ghalenoei,MF,Rouzbeh Cheshmi,"Cheshmi, Rouzbeh",40,3,Esteghlal,IRN,False
+Group G,Iran,Amir Ghalenoei,MF,Omid Noorafkan,"Noorafkan, Omid",39,1,Sepahan,IRN,False
+Group G,Iran,Amir Ghalenoei,MF,Mohammad Mohebi,"Mohebi, Mohammad",35,14,Rostov,RUS,False
+Group G,Iran,Amir Ghalenoei,MF,Mohammad Ghorbani,"Ghorbani, Mohammad",14,0,Al-Wahda,UAE,False
+Group G,Iran,Amir Ghalenoei,MF,Amirmohammad Razzaghinia,"Razzaghinia, Amirmohammad",2,0,Esteghlal,IRN,False
+Group G,Iran,Amir Ghalenoei,MF,Hadi Habibinejad,"Habibinejad, Hadi",0,0,Chadormalou,IRN,False
+Group G,Iran,Amir Ghalenoei,FW,Mehdi Taremi,"Taremi, Mehdi",103,59,Olympiacos,GRE,False
+Group G,Iran,Amir Ghalenoei,FW,Mehdi Ghayedi,"Ghayedi, Mehdi",29,10,Al-Nasr,UAE,False
+Group G,Iran,Amir Ghalenoei,FW,Amirhossein Hosseinzadeh,"Hosseinzadeh, Amirhossein",16,5,Tractor,IRN,False
+Group G,Iran,Amir Ghalenoei,FW,Ali Alipour,"Alipour, Ali",12,1,Persepolis,IRN,False
+Group G,Iran,Amir Ghalenoei,FW,Kasra Taheri,"Taheri, Kasra",2,0,Paykan,IRN,False
+Group G,Iran,Amir Ghalenoei,FW,Amirhossein Mahmoudi,"Mahmoudi, Amirhossein",1,0,Persepolis,IRN,False
+Group G,Iran,Amir Ghalenoei,FW,Dennis Eckert,"Eckert, Dennis",0,0,Standard Liège,BEL,False
+Group G,New Zealand,,GK,Max Crocombe,"Crocombe, Max",22,0,Millwall,ENG,False
+Group G,New Zealand,,DF,Tim Payne,"Payne, Tim",49,3,Wellington Phoenix,NZL,False
+Group G,New Zealand,,DF,Francis de Vries,"De Vries, Francis",18,1,Auckland FC,NZL,False
+Group G,New Zealand,,DF,Tyler Bindon,"Bindon, Tyler",23,3,Sheffield United,ENG,False
+Group G,New Zealand,,DF,Michael Boxall,"Boxall, Michael",61,1,Minnesota United FC,USA,False
+Group G,New Zealand,,MF,Joe Bell,"Bell, Joe",31,1,Viking,NOR,False
+Group G,New Zealand,,MF,Matthew Garbett,"Garbett, Matthew",35,5,Peterborough United,ENG,False
+Group G,New Zealand,,MF,Marko Stamenić,"Stamenic, Marko",37,3,Swansea City,WAL,False
+Group G,New Zealand,,FW,Chris Wood,"Wood, Chris",88,45,Nottingham Forest,ENG,True
+Group G,New Zealand,,MF,Sarpreet Singh,"Singh, Sarpreet",26,3,Wellington Phoenix,NZL,False
+Group G,New Zealand,,MF,Elijah Just,"Just, Elijah",42,9,Motherwell,SCO,False
+Group G,New Zealand,,GK,Alex Paulsen,"Paulsen, Alex",6,0,Lechia Gdańsk,POL,False
+Group G,New Zealand,,DF,Liberato Cacace,"Cacace, Liberato",35,1,Wrexham,WAL,False
+Group G,New Zealand,,MF,Alex Rufer,"Rufer, Alex",24,0,Wellington Phoenix,NZL,False
+Group G,New Zealand,,DF,Nando Pijnaker,"Pijnaker, Nando",23,0,Auckland FC,NZL,False
+Group G,New Zealand,,DF,Finn Surman,"Surman, Finn",17,2,Portland Timbers,USA,False
+Group G,New Zealand,,FW,Kosta Barbarouses,"Barbarouses, Kosta",74,10,Western Sydney Wanderers,AUS,False
+Group G,New Zealand,,FW,Ben Waine,"Waine, Ben",30,9,Port Vale,ENG,False
+Group G,New Zealand,,MF,Ben Old,"Old, Ben",22,2,Saint-Étienne,FRA,False
+Group G,New Zealand,,MF,Callum McCowatt,"Mccowatt, Callum",30,4,Silkeborg,DEN,False
+Group G,New Zealand,,FW,Jesse Randall,"Randall, Jesse",9,2,Auckland FC,NZL,False
+Group G,New Zealand,,GK,Michael Woud,"Woud, Michael",6,0,Auckland FC,NZL,False
+Group G,New Zealand,,MF,Ryan Thomas,"Thomas, Ryan",25,3,PEC Zwolle,NED,False
+Group G,New Zealand,,DF,Callan Elliot,"Elliot, Callan",9,0,Auckland FC,NZL,False
+Group G,New Zealand,,MF,Lachlan Bayliss,"Bayliss, Lachlan",2,0,Newcastle Jets,AUS,False
+Group G,New Zealand,,DF,Tommy Smith,"Smith, Tommy",56,2,Braintree Town,ENG,False
+Group H,Cape Verde,Bubista,GK,Vozinha,Vozinha,85,0,Chaves,POR,False
+Group H,Cape Verde,Bubista,GK,Márcio Rosa,"Rosa, Marcio",10,0,Montana,BUL,False
+Group H,Cape Verde,Bubista,GK,CJ dos Santos,"Dos Santos, Cj",0,0,San Diego FC,USA,False
+Group H,Cape Verde,Bubista,DF,Stopira,Stopira,60,4,Torreense,POR,False
+Group H,Cape Verde,Bubista,DF,Roberto Lopes,"Lopes, Roberto",44,0,Shamrock Rovers,IRL,False
+Group H,Cape Verde,Bubista,DF,João Paulo,Joao Paulo,40,1,FCSB,ROU,False
+Group H,Cape Verde,Bubista,DF,Diney,Diney,29,2,Al Bataeh,UAE,False
+Group H,Cape Verde,Bubista,DF,Logan Costa,"Costa, Logan",26,0,Villarreal,ESP,False
+Group H,Cape Verde,Bubista,DF,Steven Moreira,"Moreira, Steven",18,0,Columbus Crew,USA,False
+Group H,Cape Verde,Bubista,DF,Wagner Pina,"Pina, Wagner",12,0,Trabzonspor,TUR,False
+Group H,Cape Verde,Bubista,DF,Sidny Lopes Cabral,"Lopes Cabral, Sidny",8,3,Benfica,POR,False
+Group H,Cape Verde,Bubista,DF,Kelvin Pires,"Pires, Kelvin",4,1,SJK,FIN,False
+Group H,Cape Verde,Bubista,MF,Jamiro Monteiro,"Monteiro, Jamiro",53,5,PEC Zwolle,NED,False
+Group H,Cape Verde,Bubista,MF,Kevin Pina,"Pina, Kevin",30,2,Krasnodar,RUS,False
+Group H,Cape Verde,Bubista,MF,Deroy Duarte,"Duarte, Deroy",30,0,Ludogorets Razgrad,BUL,False
+Group H,Cape Verde,Bubista,MF,Telmo Arcanjo,"Arcanjo, Telmo",14,1,Vitória de Guimarães,POR,False
+Group H,Cape Verde,Bubista,MF,Laros Duarte,"Duarte, Laros",12,0,Puskás Akadémia,HUN,False
+Group H,Cape Verde,Bubista,MF,Yannick Semedo,"Semedo, Yannick",10,1,Farense,POR,False
+Group H,Cape Verde,Bubista,FW,Ryan Mendes,"Mendes, Ryan",94,22,Iğdır,TUR,True
+Group H,Cape Verde,Bubista,FW,Garry Rodrigues,"Rodrigues, Garry",59,9,Apollon Limassol,CYP,False
+Group H,Cape Verde,Bubista,FW,Willy Semedo,"Semedo, Willy",36,2,Omonia,CYP,False
+Group H,Cape Verde,Bubista,FW,Jovane Cabral,"Cabral, Jovane",25,2,Estrela Amadora,POR,False
+Group H,Cape Verde,Bubista,FW,Gilson Benchimol,"Benchimol, Gilson",21,5,Akron Tolyatti,RUS,False
+Group H,Cape Verde,Bubista,FW,Dailon Livramento,"Livramento, Dailon",20,7,Casa Pia,POR,False
+Group H,Cape Verde,Bubista,FW,Hélio Varela,"Varela, Helio",19,0,Maccabi Tel Aviv,ISR,False
+Group H,Cape Verde,Bubista,FW,Nuno da Costa,"Da Costa, Nuno",7,1,İstanbul Başakşehir,TUR,False
+Group H,Saudi Arabia,,GK,Mohammed Al-Owais,"Owais, Mohammed",62,0,Al-Ula,KSA,False
+Group H,Saudi Arabia,,GK,Nawaf Al-Aqidi,"Aqidi, Nawaf",22,0,Al-Nassr,KSA,False
+Group H,Saudi Arabia,,GK,Ahmed Al-Kassar,"Kassar, Ahmed",8,0,Al-Qadsiah,KSA,False
+Group H,Saudi Arabia,,GK,Abdulquddus Atiah,"Atiah, Abdulquddus",1,0,Al-Taawoun,KSA,False
+Group H,Saudi Arabia,,DF,Saud Abdulhamid,"Abdulhamid, Saud",53,1,Lens,FRA,False
+Group H,Saudi Arabia,,DF,Hassan Al-Tambakti,"Tambakti, Hassan",50,0,Al-Hilal,KSA,False
+Group H,Saudi Arabia,,DF,Abdulelah Al-Amri,"Amri, Abdulelah",40,1,Al-Nassr,KSA,False
+Group H,Saudi Arabia,,DF,Nawaf Boushal,"Boushal, Nawaf",23,0,Al-Nassr,KSA,False
+Group H,Saudi Arabia,,DF,Ali Majrashi,"Majrashi, Ali",20,0,Al-Ahli,KSA,False
+Group H,Saudi Arabia,,DF,Ali Lajami,"Lajami, Ali",19,1,Al-Hilal,KSA,False
+Group H,Saudi Arabia,,DF,Hassan Kadesh,"Kadesh, Hassan",18,2,Al-Ittihad,KSA,False
+Group H,Saudi Arabia,,DF,Moteb Al-Harbi,"Harbi, Moteb",10,0,Al-Hilal,KSA,False
+Group H,Saudi Arabia,,DF,Jehad Thakri,"Thakri, Jehad",6,0,Al-Qadsiah,KSA,False
+Group H,Saudi Arabia,,DF,Mohammed Abu Al-Shamat,"Abu Shamat, Mohammed",4,0,Al-Qadsiah,KSA,False
+Group H,Saudi Arabia,,DF,Zakaria Hawsawi,"Hawsawi, Zakaria",1,0,Al-Ahli,KSA,False
+Group H,Saudi Arabia,,MF,Salem Al-Dawsari,"Dawsari, Salem",107,26,Al-Hilal,KSA,True
+Group H,Saudi Arabia,,MF,Mohamed Kanno,"Kanno, Mohamed",74,8,Al-Hilal,KSA,False
+Group H,Saudi Arabia,,MF,Nasser Al-Dawsari,"Dawsari, Nasser",41,0,Al-Hilal,KSA,False
+Group H,Saudi Arabia,,MF,Abdullah Al-Khaibari,"Khaibari, Abdullah",37,0,Al-Nassr,KSA,False
+Group H,Saudi Arabia,,MF,Musab Al-Juwayr,"Juwayr, Musab",32,6,Al-Qadsiah,KSA,False
+Group H,Saudi Arabia,,MF,Ayman Yahya,"Yahya, Ayman",25,0,Al-Nassr,KSA,False
+Group H,Saudi Arabia,,MF,Ziyad Al-Johani,"Johani, Ziyad",11,0,Al-Ahli,KSA,False
+Group H,Saudi Arabia,,MF,Saleh Abu Al-Shamat,"Abu Shamat, Saleh",10,2,Al-Ahli,KSA,False
+Group H,Saudi Arabia,,MF,Sultan Mandash,"Mandash, Sultan",4,0,Al-Hilal,KSA,False
+Group H,Saudi Arabia,,MF,Alaa Al-Hejji,"Hejji, Alaa",0,0,Neom,KSA,False
+Group H,Saudi Arabia,,FW,Firas Al-Buraikan,"Buraikan, Firas",68,15,Al-Ahli,KSA,False
+Group H,Saudi Arabia,,FW,Saleh Al-Shehri,"Shehri, Saleh",55,18,Al-Ittihad,KSA,False
+Group H,Saudi Arabia,,FW,Abdullah Al-Hamdan,"Hamdan, Abdullah",47,11,Al-Nassr,KSA,False
+Group H,Saudi Arabia,,FW,Khalid Al-Ghannam,"Ghannam, Khalid",4,0,Al-Ettifaq,KSA,False
+Group H,Saudi Arabia,,FW,Abdullah Al-Salem,"Salem, Abdullah",3,0,Al-Qadsiah,KSA,False
+Group H,Spain,Luis de la Fuente,GK,Unai Simón,"Simon, Unai",57,0,Athletic Bilbao,ESP,False
+Group H,Spain,Luis de la Fuente,GK,David Raya,"Raya, David",12,0,Arsenal,ENG,False
+Group H,Spain,Luis de la Fuente,GK,Joan Garcia,"Garcia, Joan",1,0,Barcelona,ESP,False
+Group H,Spain,Luis de la Fuente,DF,Aymeric Laporte,"Laporte, Aymeric",44,2,Athletic Bilbao,ESP,False
+Group H,Spain,Luis de la Fuente,DF,Marc Cucurella,"Cucurella, Marc",23,1,Chelsea,ENG,False
+Group H,Spain,Luis de la Fuente,DF,Marcos Llorente,"Llorente, Marcos",23,0,Atlético Madrid,ESP,False
+Group H,Spain,Luis de la Fuente,DF,Eric García,"Garcia, Eric",19,0,Barcelona,ESP,False
+Group H,Spain,Luis de la Fuente,DF,Pedro Porro,"Porro, Pedro",16,0,Tottenham Hotspur,ENG,False
+Group H,Spain,Luis de la Fuente,DF,Álex Grimaldo,"Grimaldo, Alex",12,0,Bayer Leverkusen,GER,False
+Group H,Spain,Luis de la Fuente,DF,Pau Cubarsí,"Cubarsi, Pau",11,0,Barcelona,ESP,False
+Group H,Spain,Luis de la Fuente,DF,Marc Pubill,"Pubill, Marc",0,0,Atlético Madrid,ESP,False
+Group H,Spain,Luis de la Fuente,MF,Rodri,Rodri,61,4,Manchester City,ENG,True
+Group H,Spain,Luis de la Fuente,MF,Mikel Merino,"Merino, Mikel",41,10,Arsenal,ENG,False
+Group H,Spain,Luis de la Fuente,MF,Fabián Ruiz,"Ruiz, Fabian",41,6,Paris Saint-Germain,FRA,False
+Group H,Spain,Luis de la Fuente,MF,Pedri,Pedri,40,5,Barcelona,ESP,False
+Group H,Spain,Luis de la Fuente,MF,Gavi,Gavi,28,5,Barcelona,ESP,False
+Group H,Spain,Luis de la Fuente,MF,Martín Zubimendi,"Zubimendi, Martin",25,3,Arsenal,ENG,False
+Group H,Spain,Luis de la Fuente,MF,Álex Baena,"Baena, Alex",15,2,Atlético Madrid,ESP,False
+Group H,Spain,Luis de la Fuente,FW,Ferran Torres,"Torres, Ferran",55,23,Barcelona,ESP,False
+Group H,Spain,Luis de la Fuente,FW,Mikel Oyarzabal,"Oyarzabal, Mikel",52,24,Real Sociedad,ESP,False
+Group H,Spain,Luis de la Fuente,FW,Dani Olmo,"Olmo, Dani",48,12,Barcelona,ESP,False
+Group H,Spain,Luis de la Fuente,FW,Nico Williams,"Williams, Nico",30,6,Athletic Bilbao,ESP,False
+Group H,Spain,Luis de la Fuente,FW,Lamine Yamal,"Yamal, Lamine",25,6,Barcelona,ESP,False
+Group H,Spain,Luis de la Fuente,FW,Yéremy Pino,"Pino, Yeremy",21,4,Crystal Palace,ENG,False
+Group H,Spain,Luis de la Fuente,FW,Borja Iglesias,"Iglesias, Borja",6,0,Celta Vigo,ESP,False
+Group H,Spain,Luis de la Fuente,FW,Víctor Muñoz,"Munoz, Victor",2,1,Osasuna,ESP,False
+Group I,France,Didier Deschamps,GK,Brice Samba,"Samba, Brice",4,0,Rennes,FRA,False
+Group I,France,Didier Deschamps,DF,Malo Gusto,"Gusto, Malo",9,0,Chelsea,ENG,False
+Group I,France,Didier Deschamps,DF,Lucas Digne,"Digne, Lucas",56,0,Aston Villa,ENG,False
+Group I,France,Didier Deschamps,DF,Dayot Upamecano,"Upamecano, Dayot",36,2,Bayern Munich,GER,False
+Group I,France,Didier Deschamps,DF,Jules Koundé,"Kounde, Jules",46,0,Barcelona,ESP,False
+Group I,France,Didier Deschamps,MF,Manu Koné,"Kone, Manu",12,0,Roma,ITA,False
+Group I,France,Didier Deschamps,FW,Ousmane Dembélé,"Dembele, Ousmane",58,7,Paris Saint-Germain,FRA,False
+Group I,France,Didier Deschamps,MF,Aurélien Tchouaméni,"Tchouameni, Aurelien",44,3,Real Madrid,ESP,False
+Group I,France,Didier Deschamps,FW,Marcus Thuram,"Thuram, Marcus",33,3,Inter Milan,ITA,False
+Group I,France,Didier Deschamps,FW,Kylian Mbappé,"Mbappe, Kylian",96,56,Real Madrid,ESP,True
+Group I,France,Didier Deschamps,FW,Michael Olise,"Olise, Michael",15,4,Bayern Munich,GER,False
+Group I,France,Didier Deschamps,FW,Bradley Barcola,"Barcola, Bradley",18,3,Paris Saint-Germain,FRA,False
+Group I,France,Didier Deschamps,MF,N'Golo Kanté,"Kante, Ngolo",67,2,Fenerbahçe,TUR,False
+Group I,France,Didier Deschamps,MF,Adrien Rabiot,"Rabiot, Adrien",57,7,Milan,ITA,False
+Group I,France,Didier Deschamps,DF,Ibrahima Konaté,"Konate, Ibrahima",27,0,Liverpool,ENG,False
+Group I,France,Didier Deschamps,GK,Mike Maignan,"Maignan, Mike",38,0,Milan,ITA,False
+Group I,France,Didier Deschamps,DF,William Saliba,"Saliba, William",31,0,Arsenal,ENG,False
+Group I,France,Didier Deschamps,MF,Warren Zaïre-Emery,"Zaire-Emery, Warren",10,1,Paris Saint-Germain,FRA,False
+Group I,France,Didier Deschamps,DF,Théo Hernandez,"Hernandez, Theo",42,2,Al-Hilal,KSA,False
+Group I,France,Didier Deschamps,FW,Désiré Doué,"Doue, Desire",6,2,Paris Saint-Germain,FRA,False
+Group I,France,Didier Deschamps,DF,Lucas Hernandez,"Hernandez, Lucas",41,0,Paris Saint-Germain,FRA,False
+Group I,France,Didier Deschamps,FW,Jean-Philippe Mateta,"Mateta, Jean-Philippe",3,2,Crystal Palace,ENG,False
+Group I,France,Didier Deschamps,GK,Robin Risser,"Risser, Robin",0,0,Lens,FRA,False
+Group I,France,Didier Deschamps,FW,Rayan Cherki,"Cherki, Rayan",5,1,Manchester City,ENG,False
+Group I,France,Didier Deschamps,FW,Maghnes Akliouche,"Akliouche, Maghnes",7,1,Monaco,FRA,False
+Group I,France,Didier Deschamps,DF,Maxence Lacroix,"Lacroix, Maxence",2,0,Crystal Palace,ENG,False
+Group I,Iraq,,GK,Jalal Hassan,"Hassan, Jalal",100,0,Al-Zawraa,IRQ,True
+Group I,Iraq,,GK,Fahad Talib,"Talib, Fahad",20,0,Al-Talaba,IRQ,False
+Group I,Iraq,,GK,Ahmed Basil,"Basil, Ahmed",14,0,Al-Shorta,IRQ,False
+Group I,Iraq,,GK,Kumel Al-Rekabe,"Rekabe, Kumel",0,0,Erbil,IRQ,False
+Group I,Iraq,,DF,Rebin Sulaka,"Sulaka, Rebin",54,1,Port,THA,False
+Group I,Iraq,,DF,Manaf Younis,"Younis, Manaf",31,1,Al-Shorta,IRQ,False
+Group I,Iraq,,DF,Merchas Doski,"Doski, Merchas",30,0,Viktoria Plzeň,CZE,False
+Group I,Iraq,,DF,Hussein Ali,"Ali, Hussein",25,1,Pogoń Szczecin,POL,False
+Group I,Iraq,,DF,Zaid Tahseen,"Tahseen, Zaid",25,1,Pakhtakor,UZB,False
+Group I,Iraq,,DF,Frans Putros,"Putros, Frans",25,0,Persib,IDN,False
+Group I,Iraq,,DF,Maitham Jabbar,"Jabbar, Maitham",19,0,Al-Zawraa,IRQ,False
+Group I,Iraq,,DF,Ahmed Yahya,"Yahya, Ahmed",18,0,Al-Shorta,IRQ,False
+Group I,Iraq,,DF,Mustafa Saadoon,"Saadoon, Mustafa",14,0,Al-Shorta,IRQ,False
+Group I,Iraq,,DF,Akam Hashim,"Hashim, Akam",11,1,Al-Zawraa,IRQ,False
+Group I,Iraq,,DF,Ahmed Maknzi,"Maknzi, Ahmed",5,0,Al-Karma,IRQ,False
+Group I,Iraq,,DF,Dario Naamo,"Naamo, Dario",0,0,Dundee United,SCO,False
+Group I,Iraq,,MF,Ibrahim Bayesh,"Bayesh, Ibrahim",74,8,Al-Dhafra,UAE,False
+Group I,Iraq,,MF,Amir Al-Ammari,"Ammari, Amir",49,3,Cracovia,POL,False
+Group I,Iraq,,MF,Ali Jasim,"Jasim, Ali",35,2,Al-Najma,KSA,False
+Group I,Iraq,,MF,Youssef Amyn,"Amyn, Youssef",25,2,AEK Larnaca,CYP,False
+Group I,Iraq,,MF,Zidane Iqbal,"Iqbal, Zidane",22,2,Utrecht,NED,False
+Group I,Iraq,,MF,Hasan Abdulkareem,"Abdulkareem, Hasan",21,1,Al-Zawraa,IRQ,False
+Group I,Iraq,,MF,Marko Farji,"Farji, Marko",9,0,Venezia,ITA,False
+Group I,Iraq,,MF,Karrar Nabeel,"Nabeel, Karrar",8,0,Al-Zawraa,IRQ,False
+Group I,Iraq,,MF,Kevin Yakob,"Yakob, Kevin",6,0,AGF,DEN,False
+Group I,Iraq,,MF,Aimar Sher,"Sher, Aimar",5,0,Sarpsborg 08,NOR,False
+Group I,Iraq,,MF,Zaid Ismail,"Ismail, Zaid",4,0,Al-Talaba,IRQ,False
+Group I,Iraq,,MF,Peter Gwargis,"Gwargis, Peter",3,0,Duhok,IRQ,False
+Group I,Iraq,,MF,Jussef Nasrawe,"Nasrawe, Jussef",0,0,SV Ried,AUT,False
+Group I,Iraq,,MF,Ahmed Qasem,"Qasem, Ahmed",0,0,Nashville SC,USA,False
+Group I,Iraq,,FW,Aymen Hussein,"Hussein, Aymen",93,33,Al-Karma,IRQ,False
+Group I,Iraq,,FW,Mohanad Ali,"Ali, Mohanad",70,27,Dibba,UAE,False
+Group I,Iraq,,FW,Ali Al-Hamadi,"Hamadi, Ali",17,5,Luton Town,ENG,False
+Group I,Iraq,,FW,Ali Yousif,"Yousif, Ali",5,0,Al-Talaba,IRQ,False
+Group I,Norway,Ståle Solbakken,GK,Ørjan Nyland,"Nyland, Orjan",69,0,Sevilla,ESP,False
+Group I,Norway,Ståle Solbakken,MF,Morten Thorsby,"Thorsby, Morten",30,0,Cremonese,ITA,False
+Group I,Norway,Ståle Solbakken,DF,Kristoffer Ajer,"Ajer, Kristoffer",50,2,Brentford,ENG,False
+Group I,Norway,Ståle Solbakken,DF,Leo Østigård,"Ostigard, Leo",36,1,Genoa,ITA,False
+Group I,Norway,Ståle Solbakken,DF,David Møller Wolfe,"Moller Wolfe, David",20,1,Wolverhampton Wanderers,ENG,False
+Group I,Norway,Ståle Solbakken,MF,Patrick Berg,"Berg, Patrick",41,0,Bodø/Glimt,NOR,False
+Group I,Norway,Ståle Solbakken,FW,Alexander Sørloth,"Sorloth, Alexander",70,26,Atlético Madrid,ESP,False
+Group I,Norway,Ståle Solbakken,MF,Sander Berge,"Berge, Sander",64,1,Fulham,ENG,False
+Group I,Norway,Ståle Solbakken,FW,Erling Haaland,"Haaland, Erling",49,55,Manchester City,ENG,False
+Group I,Norway,Ståle Solbakken,MF,Martin Ødegaard,"Odegaard, Martin",67,4,Arsenal,ENG,True
+Group I,Norway,Ståle Solbakken,FW,Jørgen Strand Larsen,"Strand Larsen, Jorgen",26,4,Crystal Palace,ENG,False
+Group I,Norway,Ståle Solbakken,GK,Sander Tangvik,"Tangvik, Sander",0,0,Hamburger SV,GER,False
+Group I,Norway,Ståle Solbakken,GK,Egil Selvik,"Selvik, Egil",6,0,Watford,ENG,False
+Group I,Norway,Ståle Solbakken,MF,Fredrik Aursnes,"Aursnes, Fredrik",20,1,Benfica,POR,False
+Group I,Norway,Ståle Solbakken,DF,Fredrik André Bjørkan,"Bjorkan, Fredrik Andre",19,1,Bodø/Glimt,NOR,False
+Group I,Norway,Ståle Solbakken,DF,Marcus Holmgren Pedersen,"Pedersen, Marcus Holmgren",31,0,Torino,ITA,False
+Group I,Norway,Ståle Solbakken,DF,Torbjørn Heggem,"Heggem, Torbjorn",13,0,Bologna,ITA,False
+Group I,Norway,Ståle Solbakken,MF,Kristian Thorstvedt,"Thorstvedt, Kristian",35,4,Sassuolo,ITA,False
+Group I,Norway,Ståle Solbakken,MF,Thelo Aasgaard,"Aasgaard, Thelo",6,5,Rangers,SCO,False
+Group I,Norway,Ståle Solbakken,MF,Antonio Nusa,"Nusa, Antonio",22,7,RB Leipzig,GER,False
+Group I,Norway,Ståle Solbakken,MF,Andreas Schjelderup,"Schjelderup, Andreas",10,1,Benfica,POR,False
+Group I,Norway,Ståle Solbakken,MF,Oscar Bobb,"Bobb, Oscar",18,2,Fulham,ENG,False
+Group I,Norway,Ståle Solbakken,MF,Jens Petter Hauge,"Hauge, Jens Petter",14,1,Bodø/Glimt,NOR,False
+Group I,Norway,Ståle Solbakken,DF,Sondre Langås,"Langas, Sondre",2,0,Derby County,ENG,False
+Group I,Norway,Ståle Solbakken,DF,Henrik Falchener,"Falchener, Henrik",1,0,Viking,NOR,False
+Group I,Norway,Ståle Solbakken,DF,Julian Ryerson,"Ryerson, Julian",41,1,Borussia Dortmund,GER,False
+Group I,Senegal,Pape Thiaw,GK,Édouard Mendy,"Mendy, Edouard",56,0,Al-Ahli,KSA,False
+Group I,Senegal,Pape Thiaw,GK,Mory Diaw,"Diaw, Mory",4,0,Le Havre,FRA,False
+Group I,Senegal,Pape Thiaw,GK,Yehvann Diouf,"Diouf, Yehvann",2,0,Nice,FRA,False
+Group I,Senegal,Pape Thiaw,DF,Kalidou Koulibaly,"Koulibaly, Kalidou",103,2,Al-Hilal,KSA,True
+Group I,Senegal,Pape Thiaw,DF,Krépin Diatta,"Diatta, Krepin",59,2,Monaco,FRA,False
+Group I,Senegal,Pape Thiaw,DF,Moussa Niakhaté,"Niakhate, Moussa",29,0,Lyon,FRA,False
+Group I,Senegal,Pape Thiaw,DF,Ismail Jakobs,"Jakobs, Ismail",28,0,Galatasaray,TUR,False
+Group I,Senegal,Pape Thiaw,DF,Abdoulaye Seck,"Seck, Abdoulaye",21,4,Maccabi Haifa,ISR,False
+Group I,Senegal,Pape Thiaw,DF,El Hadji Malick Diouf,"Diouf, El Hadji Malick",18,1,West Ham United,ENG,False
+Group I,Senegal,Pape Thiaw,DF,Antoine Mendy,"Mendy, Antoine",6,0,Nice,FRA,False
+Group I,Senegal,Pape Thiaw,DF,Mamadou Sarr,"Sarr, Mamadou",6,0,Chelsea,ENG,False
+Group I,Senegal,Pape Thiaw,DF,Ilay Camara,"Camara, Ilay",3,0,Anderlecht,BEL,False
+Group I,Senegal,Pape Thiaw,DF,Moustapha Mbow,"Mbow, Moustapha",0,0,Paris FC,FRA,False
+Group I,Senegal,Pape Thiaw,MF,Idrissa Gueye,"Gueye, Idrissa",131,7,Everton,ENG,False
+Group I,Senegal,Pape Thiaw,MF,Pape Gueye,"Gueye, Pape",40,5,Villarreal,ESP,False
+Group I,Senegal,Pape Thiaw,MF,Pape Matar Sarr,"Sarr, Pape Matar",38,4,Tottenham Hotspur,ENG,False
+Group I,Senegal,Pape Thiaw,MF,Pathé Ciss,"Ciss, Pathe",29,0,Rayo Vallecano,ESP,False
+Group I,Senegal,Pape Thiaw,MF,Lamine Camara,"Camara, Lamine",25,7,Monaco,FRA,False
+Group I,Senegal,Pape Thiaw,MF,Habib Diarra,"Diarra, Habib",19,4,Sunderland,ENG,False
+Group I,Senegal,Pape Thiaw,MF,Bara Sapoko Ndiaye,"Sapoko Ndiaye, Bara",0,0,Bayern Munich,GER,False
+Group I,Senegal,Pape Thiaw,FW,Sadio Mané,"Mane, Sadio",126,53,Al-Nassr,KSA,False
+Group I,Senegal,Pape Thiaw,FW,Ismaïla Sarr,"Sarr, Ismaila",83,19,Crystal Palace,ENG,False
+Group I,Senegal,Pape Thiaw,FW,Iliman Ndiaye,"Ndiaye, Iliman",38,4,Everton,ENG,False
+Group I,Senegal,Pape Thiaw,FW,Nicolas Jackson,"Jackson, Nicolas",31,8,Bayern Munich,GER,False
+Group I,Senegal,Pape Thiaw,FW,Bamba Dieng,"Dieng, Bamba",21,2,Lorient,FRA,False
+Group I,Senegal,Pape Thiaw,FW,Cherif Ndiaye,"Ndiaye, Cherif",17,4,Samsunspor,TUR,False
+Group I,Senegal,Pape Thiaw,FW,Ibrahim Mbaye,"Mbaye, Ibrahim",10,3,Paris Saint-Germain,FRA,False
+Group I,Senegal,Pape Thiaw,FW,Assane Diao,"Diao, Assane",4,0,Como,ITA,False
+Group J,Argentina,Lionel Scaloni,GK,Juan Musso,"Musso, Juan",3,0,Atlético Madrid,ESP,False
+Group J,Argentina,Lionel Scaloni,DF,Leonardo Balerdi,"Balerdi, Leonardo",11,0,Marseille,FRA,False
+Group J,Argentina,Lionel Scaloni,DF,Nicolás Tagliafico,"Tagliafico, Nicolas",75,1,Lyon,FRA,False
+Group J,Argentina,Lionel Scaloni,DF,Gonzalo Montiel,"Montiel, Gonzalo",38,2,River Plate,ARG,False
+Group J,Argentina,Lionel Scaloni,MF,Leandro Paredes,"Paredes, Leandro",77,5,Boca Juniors,ARG,False
+Group J,Argentina,Lionel Scaloni,DF,Lisandro Martínez,"Martinez, Lisandro",26,1,Manchester United,ENG,False
+Group J,Argentina,Lionel Scaloni,MF,Rodrigo De Paul,"De Paul, Rodrigo",85,2,Inter Miami CF,USA,False
+Group J,Argentina,Lionel Scaloni,MF,Valentín Barco,"Barco, Valentin",2,1,Strasbourg,FRA,False
+Group J,Argentina,Lionel Scaloni,FW,Julián Alvarez,"Alvarez, Julian",51,14,Atlético Madrid,ESP,False
+Group J,Argentina,Lionel Scaloni,FW,Lionel Messi,"Messi, Lionel",198,116,Inter Miami CF,USA,True
+Group J,Argentina,Lionel Scaloni,MF,Giovani Lo Celso,"Lo Celso, Giovani",65,4,Real Betis,ESP,False
+Group J,Argentina,Lionel Scaloni,GK,Gerónimo Rulli,"Rulli, Geronimo",7,0,Marseille,FRA,False
+Group J,Argentina,Lionel Scaloni,DF,Cristian Romero,"Romero, Cristian",49,3,Tottenham Hotspur,ENG,False
+Group J,Argentina,Lionel Scaloni,MF,Exequiel Palacios,"Palacios, Exequiel",38,0,Bayer Leverkusen,GER,False
+Group J,Argentina,Lionel Scaloni,FW,Nicolás González,"Gonzalez, Nicolas",50,6,Atlético Madrid,ESP,False
+Group J,Argentina,Lionel Scaloni,FW,Thiago Almada,"Almada, Thiago",14,4,Atlético Madrid,ESP,False
+Group J,Argentina,Lionel Scaloni,FW,Giuliano Simeone,"Simeone, Giuliano",11,1,Atlético Madrid,ESP,False
+Group J,Argentina,Lionel Scaloni,FW,Nico Paz,"Paz, Nico",8,1,Como,ITA,False
+Group J,Argentina,Lionel Scaloni,DF,Nicolás Otamendi,"Otamendi, Nicolas",130,8,Benfica,POR,False
+Group J,Argentina,Lionel Scaloni,MF,Alexis Mac Allister,"Mac Allister, Alexis",44,6,Liverpool,ENG,False
+Group J,Argentina,Lionel Scaloni,FW,José Manuel López,"Lopez, Jose Manuel",3,0,Palmeiras,BRA,False
+Group J,Argentina,Lionel Scaloni,FW,Lautaro Martínez,"Martinez, Lautaro",75,36,Inter Milan,ITA,False
+Group J,Argentina,Lionel Scaloni,GK,Emiliano Martínez,"Martinez, Emiliano",59,0,Aston Villa,ENG,False
+Group J,Argentina,Lionel Scaloni,MF,Enzo Fernández,"Fernandez, Enzo",40,6,Chelsea,ENG,False
+Group J,Argentina,Lionel Scaloni,DF,Facundo Medina,"Medina, Facundo",7,0,Marseille,FRA,False
+Group J,Argentina,Lionel Scaloni,DF,Nahuel Molina,"Molina, Nahuel",58,1,Atlético Madrid,ESP,False
+Group J,Austria,,GK,Alexander Schlager,"Schlager, Alexander",25,0,Red Bull Salzburg,AUT,False
+Group J,Austria,,DF,David Affengruber,"Affengruber, David",1,0,Elche,ESP,False
+Group J,Austria,,DF,Kevin Danso,"Danso, Kevin",31,0,Tottenham Hotspur,ENG,False
+Group J,Austria,,MF,Xaver Schlager,"Schlager, Xaver",50,4,RB Leipzig,GER,False
+Group J,Austria,,DF,Stefan Posch,"Posch, Stefan",51,5,Mainz 05,GER,False
+Group J,Austria,,MF,Nicolas Seiwald,"Seiwald, Nicolas",46,1,RB Leipzig,GER,False
+Group J,Austria,,FW,Marko Arnautović,"Arnautovic, Marko",132,47,Red Star Belgrade,SRB,False
+Group J,Austria,,DF,David Alaba,"Alaba, David",112,15,Real Madrid,ESP,True
+Group J,Austria,,MF,Marcel Sabitzer,"Sabitzer, Marcel",97,25,Borussia Dortmund,GER,False
+Group J,Austria,,MF,Florian Grillitsch,"Grillitsch, Florian",58,1,Braga,POR,False
+Group J,Austria,,FW,Michael Gregoritsch,"Gregoritsch, Michael",74,24,FC Augsburg,GER,False
+Group J,Austria,,GK,Florian Wiegele,"Wiegele, Florian",1,0,Viktoria Plzeň,CZE,False
+Group J,Austria,,GK,Patrick Pentz,"Pentz, Patrick",18,0,Brøndby,DEN,False
+Group J,Austria,,FW,Saša Kalajdžić,"Kalajdzic, Sasa",21,4,LASK,AUT,False
+Group J,Austria,,DF,Philipp Lienhart,"Lienhart, Philipp",40,3,SC Freiburg,GER,False
+Group J,Austria,,DF,Phillipp Mwene,"Mwene, Phillipp",29,0,Mainz 05,GER,False
+Group J,Austria,,MF,Carney Chukwuemeka,"Chukwuemeka, Carney",2,1,Borussia Dortmund,GER,False
+Group J,Austria,,MF,Romano Schmid,"Schmid, Romano",33,3,Werder Bremen,GER,False
+Group J,Austria,,MF,Christoph Baumgartner,"Baumgartner, Christoph",58,19,RB Leipzig,GER,False
+Group J,Austria,,MF,Konrad Laimer,"Laimer, Konrad",56,7,Bayern Munich,GER,False
+Group J,Austria,,MF,Patrick Wimmer,"Wimmer, Patrick",30,1,VfL Wolfsburg,GER,False
+Group J,Austria,,DF,Alexander Prass,"Prass, Alexander",18,0,TSG Hoffenheim,GER,False
+Group J,Austria,,DF,Marco Friedl,"Friedl, Marco",10,0,Werder Bremen,GER,False
+Group J,Austria,,MF,Paul Wanner,"Wanner, Paul",2,0,PSV Eindhoven,NED,False
+Group J,Austria,,DF,Michael Svoboda,"Svoboda, Michael",4,0,Venezia,ITA,False
+Group J,Austria,,MF,Alessandro Schöpf,"Schopf, Alessandro",35,6,Wolfsberger AC,AUT,False
+Group J,Jordan,,GK,Yazeed Abulaila,"Abulaila, Yazeed",74,0,Al-Hussein,JOR,False
+Group J,Jordan,,GK,Abdallah Al-Fakhouri,"Fakhouri, Abdallah",11,0,Al-Wehdat,JOR,False
+Group J,Jordan,,GK,Nour Bani Attiah,"Bani Attiah, Nour",4,0,Al-Faisaly,JOR,False
+Group J,Jordan,,GK,Ahmad Al-Juaidi,"Juaidi, Ahmad",0,0,Shabab Al-Ordon,JOR,False
+Group J,Jordan,,DF,Ihsan Haddad,"Haddad, Ihsan",90,2,Al-Hussein,JOR,True
+Group J,Jordan,,DF,Yazan Al-Arab,"Arab, Yazan",78,3,FC Seoul,KOR,False
+Group J,Jordan,,DF,Abdallah Nasib,"Nasib, Abdallah",64,3,Al-Zawraa,IRQ,False
+Group J,Jordan,,DF,Saed Al-Rosan,"Rosan, Saed",19,2,Al-Hussein,JOR,False
+Group J,Jordan,,DF,Husam Abu Dahab,"Abu Dahab, Husam",16,0,Al-Faisaly,JOR,False
+Group J,Jordan,,DF,Mo Abualnadi,"Abualnadi, Mo",16,0,Selangor,MAS,False
+Group J,Jordan,,DF,Salim Obaid,"Obaid, Salim",9,0,Al-Hussein,JOR,False
+Group J,Jordan,,DF,Ahmad Assaf,"Assaf, Ahmad",6,0,Al-Hussein,JOR,False
+Group J,Jordan,,DF,Anas Badawi,"Badawi, Anas",0,0,Al-Faisaly,JOR,False
+Group J,Jordan,,MF,Rajaei Ayed,"Ayed, Rajaei",72,0,Al-Hussein,JOR,False
+Group J,Jordan,,MF,Noor Al-Rawabdeh,"Rawabdeh, Noor",66,3,Selangor,MAS,False
+Group J,Jordan,,MF,Ibrahim Sadeh,"Sadeh, Ibrahim",55,3,Al-Karma,IRQ,False
+Group J,Jordan,,MF,Mohammad Abu Hashish,"Abu Hashish, Mohammad",54,1,Al-Karma,IRQ,False
+Group J,Jordan,,MF,Nizar Al-Rashdan,"Rashdan, Nizar",45,4,Qatar SC,QAT,False
+Group J,Jordan,,MF,Mohannad Abu Taha,"Abu Taha, Mohannad",27,1,Al-Quwa Al-Jawiya,IRQ,False
+Group J,Jordan,,MF,Amer Jamous,"Jamous, Amer",18,1,Al-Zawraa,IRQ,False
+Group J,Jordan,,MF,Mohammad Al-Dawoud,"Dawoud, Mohammad",11,1,Al-Wehdat,JOR,False
+Group J,Jordan,,MF,Yousef Qashi,"Qashi, Yousef",0,0,Al-Hussein,JOR,False
+Group J,Jordan,,MF,Mohammad Taha,"Taha, Mohammad",0,0,Al-Hussein,JOR,False
+Group J,Jordan,,FW,Musa Al-Taamari,"Taamari, Musa",90,24,Rennes,FRA,False
+Group J,Jordan,,FW,Mahmoud Al-Mardi,"Mardi, Mahmoud",87,9,Al-Hussein,JOR,False
+Group J,Jordan,,FW,Ali Olwan,"Olwan, Ali",64,29,Al-Sailiya,QAT,False
+Group J,Jordan,,FW,Mohammad Abu Zrayq,"Abu Zrayq, Mohammad",39,5,Raja Casablanca,MAR,False
+Group J,Jordan,,FW,Ibrahim Sabra,"Sabra, Ibrahim",9,1,Lokomotiva Zagreb,CRO,False
+Group J,Jordan,,FW,Odeh Al-Fakhouri,"Fakhouri, Odeh",8,0,Pyramids,EGY,False
+Group J,Jordan,,FW,Ali Azaizeh,"Azaizeh, Ali",2,0,Al-Shabab,KSA,False
+Group K,Colombia,,GK,David Ospina,"Ospina, David",129,0,Atlético Nacional,COL,False
+Group K,Colombia,,GK,Camilo Vargas,"Vargas, Camilo",40,0,Atlas,MEX,False
+Group K,Colombia,,GK,Álvaro Montero,"Montero, Alvaro",11,0,Vélez Sarsfield,ARG,False
+Group K,Colombia,,DF,Davinson Sánchez,"Sanchez, Davinson",77,3,Galatasaray,TUR,False
+Group K,Colombia,,DF,Santiago Arias,"Arias, Santiago",66,0,Independiente,ARG,False
+Group K,Colombia,,DF,Yerry Mina,"Mina, Yerry",52,8,Cagliari,ITA,False
+Group K,Colombia,,DF,Daniel Muñoz,"Munoz, Daniel",44,3,Crystal Palace,ENG,False
+Group K,Colombia,,DF,Johan Mojica,"Mojica, Johan",43,1,Mallorca,ESP,False
+Group K,Colombia,,DF,Jhon Lucumí,"Lucumi, Jhon",35,1,Bologna,ITA,False
+Group K,Colombia,,DF,Deiver Machado,"Machado, Deiver",14,0,Nantes,FRA,False
+Group K,Colombia,,DF,Willer Ditta,"Ditta, Willer",3,0,Cruz Azul,MEX,False
+Group K,Colombia,,MF,James Rodríguez,"Rodriguez, James",124,31,Minnesota United FC,USA,True
+Group K,Colombia,,MF,Jefferson Lerma,"Lerma, Jefferson",64,5,Crystal Palace,ENG,False
+Group K,Colombia,,MF,Juan Fernando Quintero,"Quintero, Juan Fernando",47,6,River Plate,ARG,False
+Group K,Colombia,,MF,Jhon Arias,"Arias, Jhon",36,4,Palmeiras,BRA,False
+Group K,Colombia,,MF,Richard Ríos,"Rios, Richard",30,2,Benfica,POR,False
+Group K,Colombia,,MF,Kevin Castaño,"Castano, Kevin",24,0,River Plate,ARG,False
+Group K,Colombia,,MF,Jorge Carrascal,"Carrascal, Jorge",22,2,Flamengo,BRA,False
+Group K,Colombia,,MF,Jaminton Campaz,"Campaz, Jaminton",9,1,Rosario Central,ARG,False
+Group K,Colombia,,MF,Juan Portilla,"Portilla, Juan",8,0,Athletico Paranaense,BRA,False
+Group K,Colombia,,MF,Gustavo Puerta,"Puerta, Gustavo",4,1,Racing Santander,ESP,False
+Group K,Colombia,,FW,Luis Díaz,"Diaz, Luis",72,21,Bayern Munich,GER,False
+Group K,Colombia,,FW,Jhon Córdoba,"Cordoba, Jhon",21,6,Krasnodar,RUS,False
+Group K,Colombia,,FW,Luis Suárez,"Suarez, Luis",10,4,Sporting CP,POR,False
+Group K,Colombia,,FW,Cucho Hernández,"Hernandez, Cucho",7,2,Real Betis,ESP,False
+Group K,Colombia,,FW,Andrés Gómez,"Gomez, Andres",6,2,Vasco da Gama,BRA,False
+Group K,DR Congo,,GK,Lionel Mpasi,"Mpasi, Lionel",27,0,Le Havre,FRA,False
+Group K,DR Congo,,GK,Timothy Fayulu,"Fayulu, Timothy",3,0,Noah,ARM,False
+Group K,DR Congo,,GK,Matthieu Epolo,"Epolo, Matthieu",1,0,Standard Liège,BEL,False
+Group K,DR Congo,,DF,Chancel Mbemba,"Mbemba, Chancel",107,7,Lille,FRA,True
+Group K,DR Congo,,DF,Arthur Masuaku,"Masuaku, Arthur",44,4,Lens,FRA,False
+Group K,DR Congo,,DF,Gédéon Kalulu,"Kalulu, Gedeon",27,0,Aris Limassol,CYP,False
+Group K,DR Congo,,DF,Joris Kayembe,"Kayembe, Joris",24,0,Genk,BEL,False
+Group K,DR Congo,,DF,Dylan Batubinsika,"Batubinsika, Dylan",14,1,AEL,GRE,False
+Group K,DR Congo,,DF,Axel Tuanzebe,"Tuanzebe, Axel",12,1,Burnley,ENG,False
+Group K,DR Congo,,DF,Aaron Wan-Bissaka,"Wan-Bissaka, Aaron",10,0,West Ham United,ENG,False
+Group K,DR Congo,,DF,Steve Kapuadi,"Kapuadi, Steve",3,0,Widzew Łódź,POL,False
+Group K,DR Congo,,MF,Samuel Moutoussamy,"Moutoussamy, Samuel",56,0,Atromitos,GRE,False
+Group K,DR Congo,,MF,Edo Kayembe,"Kayembe, Edo",41,2,Watford,ENG,False
+Group K,DR Congo,,MF,Charles Pickel,"Pickel, Charles",33,1,Espanyol,ESP,False
+Group K,DR Congo,,MF,Gaël Kakuta,"Kakuta, Gael",30,5,AEL,GRE,False
+Group K,DR Congo,,MF,Noah Sadiki,"Sadiki, Noah",18,0,Sunderland,ENG,False
+Group K,DR Congo,,MF,Aaron Tshibola,"Tshibola, Aaron",16,1,Kilmarnock,SCO,False
+Group K,DR Congo,,MF,Ngal'ayel Mukau,"Mukau, Ngalayel",12,0,Lille,FRA,False
+Group K,DR Congo,,MF,Brian Cipenga,"Cipenga, Brian",7,0,Castellón,ESP,False
+Group K,DR Congo,,FW,Cédric Bakambu,"Bakambu, Cedric",68,21,Real Betis,ESP,False
+Group K,DR Congo,,FW,Meschak Elia,"Elia, Meschak",68,12,Alanyaspor,TUR,False
+Group K,DR Congo,,FW,Théo Bongonda,"Bongonda, Theo",37,7,Spartak Moscow,RUS,False
+Group K,DR Congo,,FW,Fiston Mayele,"Mayele, Fiston",37,6,Pyramids,EGY,False
+Group K,DR Congo,,FW,Yoane Wissa,"Wissa, Yoane",36,9,Newcastle United,ENG,False
+Group K,DR Congo,,FW,Nathanaël Mbuku,"Mbuku, Nathanael",17,2,Montpellier,FRA,False
+Group K,DR Congo,,FW,Simon Banza,"Banza, Simon",14,2,Al Jazira,UAE,False
+Group K,Portugal,,GK,Diogo Costa,"Costa, Diogo",42,0,Porto,POR,False
+Group K,Portugal,,GK,José Sá,"Sa, Jose",4,0,Wolverhampton Wanderers,ENG,False
+Group K,Portugal,,GK,Rui Silva,"Silva, Rui",2,0,Sporting CP,POR,False
+Group K,Portugal,,DF,Rúben Dias,"Dias, Ruben",74,3,Manchester City,ENG,False
+Group K,Portugal,,DF,João Cancelo,"Cancelo, Joao",66,12,Barcelona,ESP,False
+Group K,Portugal,,DF,Nélson Semedo,"Semedo, Nelson",48,0,Fenerbahçe,TUR,False
+Group K,Portugal,,DF,Nuno Mendes,"Mendes, Nuno",43,1,Paris Saint-Germain,FRA,False
+Group K,Portugal,,DF,Diogo Dalot,"Dalot, Diogo",33,3,Manchester United,ENG,False
+Group K,Portugal,,DF,Gonçalo Inácio,"Inacio, Goncalo",20,2,Sporting CP,POR,False
+Group K,Portugal,,DF,Matheus Nunes,"Nunes, Matheus",19,2,Manchester City,ENG,False
+Group K,Portugal,,DF,Renato Veiga,"Veiga, Renato",11,1,Villarreal,ESP,False
+Group K,Portugal,,DF,Tomás Araújo,"Araujo, Tomas",3,0,Benfica,POR,False
+Group K,Portugal,,MF,Bernardo Silva,"Silva, Bernardo",107,14,Manchester City,ENG,False
+Group K,Portugal,,MF,Bruno Fernandes,"Fernandes, Bruno",87,28,Manchester United,ENG,False
+Group K,Portugal,,MF,Rúben Neves,"Neves, Ruben",65,1,Al-Hilal,KSA,False
+Group K,Portugal,,MF,Vitinha,Vitinha,37,0,Paris Saint-Germain,FRA,False
+Group K,Portugal,,MF,João Neves,"Neves, Joao",21,3,Paris Saint-Germain,FRA,False
+Group K,Portugal,,MF,Samú Costa,"Costa, Samu",4,0,Mallorca,ESP,False
+Group K,Portugal,,FW,Cristiano Ronaldo,"Ronaldo, Cristiano",226,143,Al-Nassr,KSA,True
+Group K,Portugal,,FW,João Félix,"Felix, Joao",52,12,Al-Nassr,KSA,False
+Group K,Portugal,,FW,Rafael Leão,"Leao, Rafael",43,5,Milan,ITA,False
+Group K,Portugal,,FW,Gonçalo Guedes,"Guedes, Goncalo",33,7,Real Sociedad,ESP,False
+Group K,Portugal,,FW,Gonçalo Ramos,"Ramos, Goncalo",24,10,Paris Saint-Germain,FRA,False
+Group K,Portugal,,FW,Pedro Neto,"Neto, Pedro",23,2,Chelsea,ENG,False
+Group K,Portugal,,FW,Francisco Trincão,"Trincao, Francisco",17,3,Sporting CP,POR,False
+Group K,Portugal,,FW,Francisco Conceição,"Conceicao, Francisco",15,3,Juventus,ITA,False
+Group K,Uzbekistan,,GK,Utkir Yusupov,"Yusupov, Utkir",39,0,Navbahor,UZB,False
+Group K,Uzbekistan,,GK,Abduvohid Nematov,"Nematov, Abduvohid",7,0,Nasaf,UZB,False
+Group K,Uzbekistan,,GK,Botirali Ergashev,"Ergashev, Botirali",2,0,Neftchi,UZB,False
+Group K,Uzbekistan,,DF,Rustam Ashurmatov,"Ashurmatov, Rustam",47,1,Esteghlal,IRN,False
+Group K,Uzbekistan,,DF,Farrukh Sayfiev,"Sayfiev, Farrukh",44,1,Neftchi,UZB,False
+Group K,Uzbekistan,,DF,Khojiakbar Alijonov,"Alijonov, Khojiakbar",40,2,Pakhtakor,UZB,False
+Group K,Uzbekistan,,DF,Sherzod Nasrullaev,"Nasrullaev, Sherzod",29,2,Nasaf,UZB,False
+Group K,Uzbekistan,,DF,Umar Eshmurodov,"Eshmurodov, Umar",29,0,Nasaf,UZB,False
+Group K,Uzbekistan,,DF,Abdukodir Khusanov,"Khusanov, Abdukodir",25,0,Manchester City,ENG,False
+Group K,Uzbekistan,,DF,Abdulla Abdullaev,"Abdullaev, Abdulla",16,0,Dibba,UAE,False
+Group K,Uzbekistan,,DF,Bekhruz Karimov,"Karimov, Bekhruz",2,0,Surkhon,UZB,False
+Group K,Uzbekistan,,DF,Jakhongir Urozov,"Urozov, Jakhongir",2,0,Dinamo Samarqand,UZB,False
+Group K,Uzbekistan,,DF,Avazbek Ulmasaliev,"Ulmasaliev, Avazbek",0,0,AGMK,UZB,False
+Group K,Uzbekistan,,MF,Otabek Shukurov,"Shukurov, Otabek",82,9,Baniyas,UAE,False
+Group K,Uzbekistan,,MF,Odiljon Hamrobekov,"Hamrobekov, Odiljon",71,1,Tractor,IRN,False
+Group K,Uzbekistan,,MF,Jamshid Iskanderov,"Iskanderov, Jamshid",37,4,Neftchi,UZB,False
+Group K,Uzbekistan,,MF,Akmal Mozgovoy,"Mozgovoy, Akmal",23,1,Pakhtakor,UZB,False
+Group K,Uzbekistan,,MF,Azizjon Ganiev,"Ganiev, Azizjon",18,0,Al Bataeh,UAE,False
+Group K,Uzbekistan,,MF,Jasurbek Jaloliddinov,"Jaloliddinov, Jasurbek",1,0,Sogdiana,UZB,False
+Group K,Uzbekistan,,MF,Umarali Rakhmonaliev,"Rakhmonaliev, Umarali",1,0,Sabah,AZE,False
+Group K,Uzbekistan,,MF,Sherzod Esanov,"Esanov, Sherzod",0,0,Buxoro,UZB,False
+Group K,Uzbekistan,,FW,Eldor Shomurodov,"Shomurodov, Eldor",90,44,İstanbul Başakşehir,TUR,True
+Group K,Uzbekistan,,FW,Igor Sergeev,"Sergeev, Igor",81,24,Persepolis,IRN,False
+Group K,Uzbekistan,,FW,Jaloliddin Masharipov,"Masharipov, Jaloliddin",74,12,Esteghlal,IRN,False
+Group K,Uzbekistan,,FW,Oston Urunov,"Urunov, Oston",40,10,Persepolis,IRN,False
+Group K,Uzbekistan,,FW,Dostonbek Khamdamov,"Khamdamov, Dostonbek",33,5,Pakhtakor,UZB,False
+Group K,Uzbekistan,,FW,Abbosbek Fayzullaev,"Fayzullaev, Abbosbek",30,8,İstanbul Başakşehir,TUR,False
+Group K,Uzbekistan,,FW,Azizbek Amonov,"Amonov, Azizbek",11,2,Buxoro,UZB,False
+Group K,Uzbekistan,,FW,Ruslanbek Jiyanov,"Jiyanov, Ruslanbek",5,0,Navbahor,UZB,False
+Group K,Uzbekistan,,FW,Sherzod Temirov,"Temirov, Sherzod",2,0,Erbil,IRQ,False
+Group L,Croatia,Zlatko Dalić,GK,Dominik Livaković,"Livakovic, Dominik",73,0,Dinamo Zagreb,CRO,False
+Group L,Croatia,Zlatko Dalić,GK,Dominik Kotarski,"Kotarski, Dominik",3,0,Copenhagen,DEN,False
+Group L,Croatia,Zlatko Dalić,GK,Ivor Pandur,"Pandur, Ivor",0,0,Hull City,ENG,False
+Group L,Croatia,Zlatko Dalić,DF,Joško Gvardiol,"Gvardiol, Josko",46,4,Manchester City,ENG,False
+Group L,Croatia,Zlatko Dalić,DF,Duje Ćaleta-Car,"Caleta-Car, Duje",38,1,Real Sociedad,ESP,False
+Group L,Croatia,Zlatko Dalić,DF,Josip Šutalo,"Sutalo, Josip",31,0,Ajax,NED,False
+Group L,Croatia,Zlatko Dalić,DF,Josip Stanišić,"Stanisic, Josip",29,0,Bayern Munich,GER,False
+Group L,Croatia,Zlatko Dalić,DF,Marin Pongračić,"Pongracic, Marin",18,0,Fiorentina,ITA,False
+Group L,Croatia,Zlatko Dalić,DF,Martin Erlić,"Erlic, Martin",12,1,Midtjylland,DEN,False
+Group L,Croatia,Zlatko Dalić,DF,Luka Vušković,"Vuskovic, Luka",4,1,Hamburger SV,GER,False
+Group L,Croatia,Zlatko Dalić,MF,Luka Modrić,"Modric, Luka",196,28,Milan,ITA,True
+Group L,Croatia,Zlatko Dalić,MF,Mateo Kovačić,"Kovacic, Mateo",111,5,Manchester City,ENG,False
+Group L,Croatia,Zlatko Dalić,MF,Mario Pašalić,"Pasalic, Mario",83,11,Atalanta,ITA,False
+Group L,Croatia,Zlatko Dalić,MF,Nikola Vlašić,"Vlasic, Nikola",61,10,Torino,ITA,False
+Group L,Croatia,Zlatko Dalić,MF,Luka Sučić,"Sucic, Luka",19,1,Real Sociedad,ESP,False
+Group L,Croatia,Zlatko Dalić,MF,Martin Baturina,"Baturina, Martin",17,1,Como,ITA,False
+Group L,Croatia,Zlatko Dalić,MF,Kristijan Jakić,"Jakic, Kristijan",16,2,FC Augsburg,GER,False
+Group L,Croatia,Zlatko Dalić,MF,Petar Sučić,"Sucic, Petar",15,1,Inter Milan,ITA,False
+Group L,Croatia,Zlatko Dalić,MF,Nikola Moro,"Moro, Nikola",9,0,Bologna,ITA,False
+Group L,Croatia,Zlatko Dalić,MF,Toni Fruk,"Fruk, Toni",7,1,Rijeka,CRO,False
+Group L,Croatia,Zlatko Dalić,FW,Ivan Perišić,"Perisic, Ivan",152,38,PSV Eindhoven,NED,False
+Group L,Croatia,Zlatko Dalić,FW,Andrej Kramarić,"Kramaric, Andrej",114,36,TSG Hoffenheim,GER,False
+Group L,Croatia,Zlatko Dalić,FW,Ante Budimir,"Budimir, Ante",36,6,Osasuna,ESP,False
+Group L,Croatia,Zlatko Dalić,FW,Marco Pašalić,"Pasalic, Marco",13,1,Orlando City,USA,False
+Group L,Croatia,Zlatko Dalić,FW,Petar Musa,"Musa, Petar",10,1,FC Dallas,USA,False
+Group L,Croatia,Zlatko Dalić,FW,Igor Matanović,"Matanovic, Igor",8,2,SC Freiburg,GER,False
+Group L,England,,GK,Jordan Pickford,"Pickford, Jordan",82,0,Everton,ENG,False
+Group L,England,,GK,Dean Henderson,"Henderson, Dean",4,0,Crystal Palace,ENG,False
+Group L,England,,GK,James Trafford,"Trafford, James",1,0,Manchester City,ENG,False
+Group L,England,,DF,John Stones,"Stones, John",87,3,Manchester City,ENG,False
+Group L,England,,DF,Marc Guéhi,"Guehi, Marc",27,1,Manchester City,ENG,False
+Group L,England,,DF,Reece James,"James, Reece",22,1,Chelsea,ENG,False
+Group L,England,,DF,Ezri Konsa,"Konsa, Ezri",18,1,Aston Villa,ENG,False
+Group L,England,,DF,Dan Burn,"Burn, Dan",6,0,Newcastle United,ENG,False
+Group L,England,,DF,Tino Livramento,"Livramento, Tino",5,0,Newcastle United,ENG,False
+Group L,England,,DF,Djed Spence,"Spence, Djed",4,0,Tottenham Hotspur,ENG,False
+Group L,England,,DF,Nico O'Reilly,"O'Reilly, Nico",3,0,Manchester City,ENG,False
+Group L,England,,DF,Jarell Quansah,"Quansah, Jarell",1,0,Bayer Leverkusen,GER,False
+Group L,England,,MF,Jordan Henderson,"Henderson, Jordan",89,3,Brentford,ENG,False
+Group L,England,,MF,Declan Rice,"Rice, Declan",72,6,Arsenal,ENG,False
+Group L,England,,MF,Jude Bellingham,"Bellingham, Jude",46,6,Real Madrid,ESP,False
+Group L,England,,MF,Morgan Rogers,"Rogers, Morgan",13,1,Aston Villa,ENG,False
+Group L,England,,MF,Kobbie Mainoo,"Mainoo, Kobbie",12,0,Manchester United,ENG,False
+Group L,England,,MF,Elliot Anderson,"Anderson, Elliot",7,0,Nottingham Forest,ENG,False
+Group L,England,,FW,Harry Kane,"Kane, Harry",112,78,Bayern Munich,GER,True
+Group L,England,,FW,Marcus Rashford,"Rashford, Marcus",70,18,Barcelona,ESP,False
+Group L,England,,FW,Bukayo Saka,"Saka, Bukayo",48,14,Arsenal,ENG,False
+Group L,England,,FW,Ollie Watkins,"Watkins, Ollie",20,6,Aston Villa,ENG,False
+Group L,England,,FW,Anthony Gordon,"Gordon, Anthony",17,2,Newcastle United{{refn,ENG,False
+Group L,England,,FW,Eberechi Eze,"Eze, Eberechi",16,3,Arsenal,ENG,False
+Group L,England,,FW,Noni Madueke,"Madueke, Noni",10,1,Arsenal,ENG,False
+Group L,England,,FW,Ivan Toney,"Toney, Ivan",7,1,Al-Ahli,KSA,False
+Group L,Ghana,,GK,Lawrence Ati-Zigi,"Ati-Zigi, Lawrence",28,0,St. Gallen,SUI,False
+Group L,Ghana,,GK,Benjamin Asare,"Asare, Benjamin",10,0,Hearts of Oak,GHA,False
+Group L,Ghana,,GK,Solomon Agbasi,"Agbasi, Solomon",1,0,Hearts of Oak,GHA,False
+Group L,Ghana,,GK,Joseph Anang,"Anang, Joseph",1,0,St Patrick's Athletic,IRL,False
+Group L,Ghana,,GK,Paul Reverson,"Reverson, Paul",0,0,Jong Ajax,NED,False
+Group L,Ghana,,DF,Abdul Rahman Baba,"Baba, Abdul Rahman",52,1,PAOK,GRE,False
+Group L,Ghana,,DF,Gideon Mensah,"Mensah, Gideon",39,0,Auxerre,FRA,False
+Group L,Ghana,,DF,Alexander Djiku,"Djiku, Alexander",38,4,Spartak Moscow,RUS,False
+Group L,Ghana,,DF,Alidu Seidu,"Seidu, Alidu",23,1,Rennes,FRA,False
+Group L,Ghana,,DF,Jerome Opoku,"Opoku, Jerome",10,1,İstanbul Başakşehir,TUR,False
+Group L,Ghana,,DF,Jonas Adjetey,"Adjetey, Jonas",9,0,VfL Wolfsburg,GER,False
+Group L,Ghana,,DF,Abdul Mumin,"Mumin, Abdul",4,0,Rayo Vallecano,ESP,False
+Group L,Ghana,,DF,Kojo Peprah Oppong,"Peprah Oppong, Kojo",4,0,Nice,FRA,False
+Group L,Ghana,,DF,Marvin Senaya,"Senaya, Marvin",1,0,Auxerre,FRA,False
+Group L,Ghana,,MF,Thomas Partey,"Partey, Thomas",56,15,Villarreal,ESP,False
+Group L,Ghana,,MF,Abdul Fatawu,"Fatawu, Abdul",27,3,Leicester City,ENG,False
+Group L,Ghana,,MF,Kamaldeen Sulemana,"Sulemana, Kamaldeen",27,1,Atalanta,ITA,False
+Group L,Ghana,,MF,Elisha Owusu,"Owusu, Elisha",19,0,Auxerre,FRA,False
+Group L,Ghana,,MF,Caleb Yirenkyi,"Yirenkyi, Caleb",10,0,Nordsjælland,DEN,False
+Group L,Ghana,,MF,Kwasi Sibo,"Sibo, Kwasi",7,0,Oviedo,ESP,False
+Group L,Ghana,,MF,Augustine Boakye,"Boakye, Augustine",0,0,Saint-Étienne,FRA,False
+Group L,Ghana,,FW,Jordan Ayew,"Ayew, Jordan",117,33,Leicester City,ENG,True
+Group L,Ghana,,FW,Antoine Semenyo,"Semenyo, Antoine",34,3,Manchester City,ENG,False
+Group L,Ghana,,FW,Iñaki Williams,"Williams, Inaki",25,2,Athletic Bilbao,ESP,False
+Group L,Ghana,,FW,Ernest Nuamah,"Nuamah, Ernest",18,4,Lyon,FRA,False
+Group L,Ghana,,FW,Christopher Bonsu Baah,"Bonsu Baah, Christopher",8,0,Al-Qadsiah,KSA,False
+Group L,Ghana,,FW,Brandon Thomas-Asante,"Thomas-Asante, Brandon",7,1,Coventry City,ENG,False
+Group L,Ghana,,FW,Prince Kwabena Adu,"Adu, Prince Kwabena",4,0,Viktoria Plzeň,CZE,False
+Group L,Panama,,GK,Luis Mejía,"Mejia, Luis",56,0,Nacional,URU,False
+Group L,Panama,,GK,Orlando Mosquera,"Mosquera, Orlando",46,0,Al-Fayha,KSA,False
+Group L,Panama,,GK,César Samudio,"Samudio, Cesar",4,0,Marathón,HON,False
+Group L,Panama,,DF,Eric Davis,"Davis, Eric",104,9,Plaza Amador,PAN,False
+Group L,Panama,,DF,Fidel Escobar,"Escobar, Fidel",96,4,Saprissa,CRC,False
+Group L,Panama,,DF,Michael Amir Murillo,"Murillo, Michael Amir",91,9,Beşiktaş,TUR,False
+Group L,Panama,,DF,Roderick Miller,"Miller, Roderick",48,2,Turan Tovuz,AZE,False
+Group L,Panama,,DF,Andrés Andrade,"Andrade, Andres",47,1,LASK,AUT,False
+Group L,Panama,,DF,César Blackman,"Blackman, Cesar",37,3,Slovan Bratislava,SVK,False
+Group L,Panama,,DF,José Córdoba,"Cordoba, Jose",30,1,Norwich City,ENG,False
+Group L,Panama,,DF,Jiovany Ramos,"Ramos, Jiovany",20,1,Puerto Cabello,VEN,False
+Group L,Panama,,DF,Jorge Gutiérrez,"Gutierrez, Jorge",17,0,Deportivo La Guaira,VEN,False
+Group L,Panama,,DF,Edgardo Fariña,"Farina, Edgardo",15,0,Pari Nizhny Novgorod,RUS,False
+Group L,Panama,,MF,Aníbal Godoy,"Godoy, Anibal",159,4,San Diego FC,USA,True
+Group L,Panama,,MF,Alberto Quintero,"Quintero, Alberto",140,7,Plaza Amador,PAN,False
+Group L,Panama,,MF,Yoel Bárcenas,"Barcenas, Yoel",101,10,Mazatlán,MEX,False
+Group L,Panama,,MF,Adalberto Carrasquilla,"Carrasquilla, Adalberto",73,3,UNAM,MEX,False
+Group L,Panama,,MF,José Luis Rodríguez,"Rodriguez, Jose Luis",67,8,Juárez,MEX,False
+Group L,Panama,,MF,Cristian Martínez,"Martinez, Cristian",63,2,Ironi Kiryat Shmona,ISR,False
+Group L,Panama,,MF,César Yanis,"Yanis, Cesar",55,5,Cobresal,CHI,False
+Group L,Panama,,MF,Carlos Harvey,"Harvey, Carlos",25,2,Minnesota United FC,USA,False
+Group L,Panama,,MF,Azarias Londoño,"Londono, Azarias",10,0,Universidad Católica,ECU,False
+Group L,Panama,,FW,José Fajardo,"Fajardo, Jose",65,17,Universidad Católica,ECU,False
+Group L,Panama,,FW,Ismael Díaz,"Diaz, Ismael",54,17,León,MEX,False
+Group L,Panama,,FW,Cecilio Waterman,"Waterman, Cecilio",52,14,Universidad de Concepción,CHI,False
+Group L,Panama,,FW,Tomás Rodríguez,"Rodriguez, Tomas",11,3,Saprissa,CRC,False

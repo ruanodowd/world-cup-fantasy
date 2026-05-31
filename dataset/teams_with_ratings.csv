@@ -1,0 +1,49 @@
+id,team_name,fifa_code,group_letter,rating
+1,Mexico,MEX,A,1860.0
+2,South Africa,RSA,A,1524.0
+3,South Korea,KOR,A,1752.0
+4,Bosnia and Herzegovina,BIH,A,1594.0
+5,Canada,CAN,B,1784.0
+6,Sweden,SWE,B,1719.0
+7,Qatar,QAT,B,1423.0
+8,Switzerland,SUI,B,1889.0
+9,Brazil,BRA,C,1984.0
+10,Morocco,MAR,C,1822.0
+11,Haiti,HAI,C,1532.0
+12,Scotland,SCO,C,1767.0
+13,USA,USA,D,1721.0
+14,Paraguay,PAR,D,1833.0
+15,Australia,AUS,D,1783.0
+16,Turkey,TUR,D,1902.0
+17,Germany,GER,E,1923.0
+18,Curaçao,CUR,E,1436.0
+19,Côte d'Ivoire,CIV,E,1676.0
+20,Ecuador,ECU,E,1933.0
+21,Netherlands,NED,F,1961.0
+22,Japan,JPN,F,1904.0
+23,Czechia,CZE,F,1726.0
+24,Tunisia,TUN,F,1636.0
+25,Belgium,BEL,G,1867.0
+26,Egypt,EGY,G,1699.0
+27,IR Iran,IRN,G,1760.0
+28,New Zealand,NZL,G,1585.0
+29,Spain,ESP,H,2165.0
+30,Cabo Verde,CPV,H,1549.0
+31,Saudi Arabia,KSA,H,1568.0
+32,Uruguay,URU,H,1892.0
+33,France,FRA,I,2081.0
+34,Senegal,SEN,I,1878.0
+35,Iraq,IRQ,I,1607.0
+36,Norway,NOR,I,1912.0
+37,Argentina,ARG,J,2113.0
+38,Algeria,ALG,J,1743.0
+39,Austria,AUT,J,1827.0
+40,Jordan,JOR,J,1690.0
+41,Portugal,POR,K,1984.0
+42,Congo DR,COD,K,1655.0
+43,Uzbekistan,UZB,K,1727.0
+44,Colombia,COL,K,1975.0
+45,England,ENG,L,2020.0
+46,Croatia,CRO,L,1930.0
+47,Ghana,GHA,L,1503.0
+48,Panama,PAN,L,1737.0
